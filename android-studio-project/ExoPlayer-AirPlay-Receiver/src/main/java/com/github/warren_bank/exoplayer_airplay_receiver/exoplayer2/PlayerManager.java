@@ -25,6 +25,7 @@ import androidx.media3.common.Timeline;
 import androidx.media3.common.util.Clock;
 import androidx.media3.datasource.DataSource;
 import androidx.media3.datasource.DefaultHttpDataSource;
+import androidx.media3.datasource.HttpDataSource;
 import androidx.media3.datasource.RawResourceDataSource;
 import androidx.media3.datasource.cache.CacheDataSource;
 import androidx.media3.datasource.rtmp.RtmpDataSource;
@@ -1649,39 +1650,121 @@ public final class PlayerManager implements Player.Listener, PreferencesMgr.OnPr
     if ((error == null) || (exoPlayer == null))
       return;
 
-    switch(error.errorCode) {
+    boolean hasCurrentItem = (exoPlayer.getCurrentMediaItemIndex() != C.INDEX_UNSET);
+    if (!hasCurrentItem) return;
+
+    boolean shouldRetry = false;
+
+    if (canRetry()) {
+      boolean hasTimeline = !exoPlayer.getCurrentTimeline().isEmpty();
+      if (hasTimeline) {
+        boolean isLiveAndDynamic = exoPlayer.isCurrentMediaItemLive() && exoPlayer.isCurrentMediaItemDynamic();
+        shouldRetry = isLiveAndDynamic && isRetryableLiveError(error);
+      }
+    }
+
+    if (shouldRetry) {
+      scheduleRetry();
+    }
+    else {
+      cancelPendingRetry();
+      exoPlayer.seekToNextMediaItem();
+    }
+  }
+
+  private boolean isRetryableLiveError(PlaybackException error) {
+    if (error == null) return false;
+
+    boolean shouldRetry = false;
+
+    // https://github.com/androidx/media/blob/1.11.0/libraries/common/src/main/java/androidx/media3/common/PlaybackException.java#L59-L109
+    switch (error.errorCode) {
       case PlaybackException.ERROR_CODE_BEHIND_LIVE_WINDOW :
-      case PlaybackException.ERROR_CODE_IO_READ_POSITION_OUT_OF_RANGE :
-      case PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED :
-      case PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_TIMEOUT :
-      case PlaybackException.ERROR_CODE_DRM_SYSTEM_ERROR :
-      case PlaybackException.ERROR_CODE_DRM_DEVICE_REVOKED :
-      case PlaybackException.ERROR_CODE_DRM_LICENSE_EXPIRED : {
-        retry(true);
+      case PlaybackException.ERROR_CODE_IO_UNSPECIFIED:
+      case PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED:
+      case PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_TIMEOUT:
+        shouldRetry = true;
         break;
-      }
-      case PlaybackException.ERROR_CODE_IO_INVALID_HTTP_CONTENT_TYPE :
-      case PlaybackException.ERROR_CODE_IO_BAD_HTTP_STATUS :
-      case PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND :
-      case PlaybackException.ERROR_CODE_IO_NO_PERMISSION :
-      case PlaybackException.ERROR_CODE_IO_CLEARTEXT_NOT_PERMITTED :
-      case PlaybackException.ERROR_CODE_PARSING_CONTAINER_MALFORMED :
-      case PlaybackException.ERROR_CODE_PARSING_MANIFEST_MALFORMED :
-      case PlaybackException.ERROR_CODE_PARSING_CONTAINER_UNSUPPORTED :
-      case PlaybackException.ERROR_CODE_PARSING_MANIFEST_UNSUPPORTED :
-      case PlaybackException.ERROR_CODE_DECODER_INIT_FAILED :
-      case PlaybackException.ERROR_CODE_DECODER_QUERY_FAILED :
-      case PlaybackException.ERROR_CODE_DECODING_FAILED :
-      case PlaybackException.ERROR_CODE_DECODING_FORMAT_EXCEEDS_CAPABILITIES :
-      case PlaybackException.ERROR_CODE_DECODING_FORMAT_UNSUPPORTED :
-      case PlaybackException.ERROR_CODE_AUDIO_TRACK_INIT_FAILED :
-      case PlaybackException.ERROR_CODE_DRM_SCHEME_UNSUPPORTED :
-      case PlaybackException.ERROR_CODE_DRM_PROVISIONING_FAILED :
-      case PlaybackException.ERROR_CODE_DRM_CONTENT_ERROR :
-      case PlaybackException.ERROR_CODE_DRM_LICENSE_ACQUISITION_FAILED : {
-        exoPlayer.seekToNextMediaItem();
+
+      case PlaybackException.ERROR_CODE_IO_BAD_HTTP_STATUS:
+        shouldRetry = isRetryableHttpStatus(error);
         break;
+    }
+
+    Log.d(TAG, "Live and dynamic stream has encountered " + (shouldRetry ? "recoverable" : "unrecoverable") + " error: " + PlaybackException.getErrorCodeName(error.errorCode));
+    return shouldRetry;
+  }
+
+  private boolean isRetryableHttpStatus(PlaybackException error) {
+    // The HTTP status is available on the underlying HttpDataSource exception.
+    // https://github.com/androidx/media/blob/1.11.0/libraries/datasource/src/main/java/androidx/media3/datasource/HttpDataSource.java#L416
+    // https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status
+
+    boolean shouldRetry = false;
+    Throwable cause = error.getCause();
+
+    while (cause != null) {
+      if (cause instanceof HttpDataSource.InvalidResponseCodeException) {
+        int status = ((HttpDataSource.InvalidResponseCodeException) cause).responseCode;
+        Log.d(TAG, "HTTP status code: " + status);
+
+        // recoverable status codes: 408 Request Timeout, 429 Too Many Requests, 5xx Server errors
+        if ((status == 408) || (status == 429) || (status >= 500 && status <= 599)) {
+          shouldRetry = true;
+          break;
+        }
       }
+      cause = cause.getCause();
+    }
+
+    return shouldRetry;
+  }
+
+  // TODO: move these static values to user Preferences
+  // =====
+  // retry for 30 seconds @ 0.5 second intervals
+  private static final int MAX_RETRIES = 60;
+  private static final long RETRY_DELAY_MS = 500L;
+
+  private int retryCount = 0;
+  private boolean retryPending = false;
+
+  private final Runnable retryRunnable = () -> {
+    retryPending = false;
+
+    if (exoPlayer != null)
+      retry(true);
+  };
+
+  private void scheduleRetry() {
+    if ((exoPlayer == null) || retryPending || !canRetry()) return;
+
+    retryCount++;
+    retryPending = true;
+
+    handler.postDelayed(retryRunnable, RETRY_DELAY_MS);
+  }
+
+  private boolean canRetry() {
+    return (retryCount < MAX_RETRIES);
+  }
+
+  private void cancelPendingRetry() {
+    handler.removeCallbacks(retryRunnable);
+    retryPending = false;
+  }
+
+  @Override
+  public void onMediaItemTransition(MediaItem mediaItem, int reason) {
+    cancelPendingRetry();
+    retryCount = 0;
+  }
+
+  @Override
+  public void onIsPlayingChanged(boolean isPlaying) {
+    if (isPlaying) {
+      cancelPendingRetry();
+      retryCount = 0;
     }
   }
 
