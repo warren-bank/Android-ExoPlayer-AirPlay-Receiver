@@ -68,6 +68,8 @@
   <string translatable="false" name="prefkey_seek_forward_ms_increment">seek_forward_ms_increment</string>
   <string translatable="false" name="prefkey_audio_volume_percent_increment">audio_volume_percent_increment</string>
   <string translatable="false" name="prefkey_audio_volume_boost_db_increment">audio_volume_boost_db_increment</string>
+  <string translatable="false" name="prefkey_max_live_stream_retries">max_live_stream_retries</string>
+  <string translatable="false" name="prefkey_live_stream_retry_ms_interval">live_stream_retry_ms_interval</string>
   <string translatable="false" name="prefkey_ts_extractor_timestamp_search_bytes_factor">ts_extractor_timestamp_search_bytes_factor</string>
   <string translatable="false" name="prefkey_enable_tunneled_video_playback">enable_tunneled_video_playback</string>
   <string translatable="false" name="prefkey_enable_hdmv_dts_audio_streams">enable_hdmv_dts_audio_streams</string>
@@ -124,6 +126,14 @@
   <!-- Settings: Audio Volume Boost Increment (dB) -->
   <string name="pref_audio_volume_boost_db_increment_title">Audio Volume Boost Increment (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">when at 100%, amplification increment..</string>
+
+  <!-- Settings: Max Live Stream Retries -->
+  <string name="pref_max_live_stream_retries_title">Max Live Stream Retries</string>
+  <string name="pref_max_live_stream_retries_summary">skip to next video in queue after this many network errors, or 0 to retry indefinitely..</string>
+
+  <!-- Settings: Live Stream Retry Interval (ms) -->
+  <string name="pref_live_stream_retry_ms_interval_title">Live Stream Retry Interval (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">time between each retry attempt..</string>
 
   <!-- Settings: factor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES -->
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">factor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>

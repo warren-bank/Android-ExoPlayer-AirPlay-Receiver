@@ -80,6 +80,24 @@
       android:maxLength="5" />
 
     <com.github.warren_bank.exoplayer_airplay_receiver.ui.settings.preference.NumericPreference
+      android:key="@string/prefkey_max_live_stream_retries"
+      android:defaultValue="@integer/prefval_max_live_stream_retries"
+      android:title="@string/pref_max_live_stream_retries_title"
+      android:summary="@string/pref_max_live_stream_retries_summary"
+      android:inputType="number"
+      android:numeric="integer"
+      android:maxLength="6" />
+
+    <com.github.warren_bank.exoplayer_airplay_receiver.ui.settings.preference.NumericPreference
+      android:key="@string/prefkey_live_stream_retry_ms_interval"
+      android:defaultValue="@integer/prefval_live_stream_retry_ms_interval"
+      android:title="@string/pref_live_stream_retry_ms_interval_title"
+      android:summary="@string/pref_live_stream_retry_ms_interval_summary"
+      android:inputType="number"
+      android:numeric="integer"
+      android:maxLength="6" />
+
+    <com.github.warren_bank.exoplayer_airplay_receiver.ui.settings.preference.NumericPreference
       android:key="@string/prefkey_ts_extractor_timestamp_search_bytes_factor"
       android:defaultValue="@dimen/prefval_ts_extractor_timestamp_search_bytes_factor"
       android:title="@string/pref_ts_extractor_timestamp_search_bytes_factor_title"

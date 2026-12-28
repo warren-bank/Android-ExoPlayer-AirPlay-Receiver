@@ -789,6 +789,14 @@ __extended APIs:__
       - description: number of dB that volume amplification is changed each time a hardware volume button is pressed
       - context: applies when volume is &gt; 100%
       - default: `0.50`
+    * _max-live-stream-retries_
+      - type: integer
+      - description: number of times to retry a live stream that has stopped due to a network error, or `0` to retry indefinitely
+      - default: `60`
+    * _live-stream-retry-ms-interval_
+      - type: integer
+      - description: number of milliseconds between each retry attempt
+      - default: `500` (ie: 0.5 seconds &rarr; 30 seconds to perform 60 retries)
     * _ts-extractor-timestamp-search-bytes-factor_
       - type: float
       - description: multiplication factor used to adjust the maximum number of bytes to search at the start/end of each media file to obtain its first and last Program Clock Reference (PCR) values to compute the duration

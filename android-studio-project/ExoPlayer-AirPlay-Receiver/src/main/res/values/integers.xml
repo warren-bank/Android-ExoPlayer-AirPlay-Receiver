@@ -12,5 +12,7 @@
   <integer name="prefval_max_parallel_downloads">6</integer>
   <integer name="prefval_seek_back_ms_increment">5000</integer>
   <integer name="prefval_seek_forward_ms_increment">15000</integer>
+  <integer name="prefval_max_live_stream_retries">60</integer>
+  <integer name="prefval_live_stream_retry_ms_interval">500</integer>
 
 </resources>

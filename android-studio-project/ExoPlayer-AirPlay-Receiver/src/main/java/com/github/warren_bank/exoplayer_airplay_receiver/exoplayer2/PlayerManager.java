@@ -1720,12 +1720,6 @@ public final class PlayerManager implements Player.Listener, PreferencesMgr.OnPr
     return shouldRetry;
   }
 
-  // TODO: move these static values to user Preferences
-  // =====
-  // retry for 30 seconds @ 0.5 second intervals
-  private static final int MAX_RETRIES = 60;
-  private static final long RETRY_DELAY_MS = 500L;
-
   private int retryCount = 0;
   private boolean retryPending = false;
 
@@ -1742,11 +1736,15 @@ public final class PlayerManager implements Player.Listener, PreferencesMgr.OnPr
     retryCount++;
     retryPending = true;
 
-    handler.postDelayed(retryRunnable, RETRY_DELAY_MS);
+    long RETRY_INTERVAL_MS = (long) Math.max(0, PreferencesMgr.get_live_stream_retry_ms_interval());
+
+    handler.postDelayed(retryRunnable, RETRY_INTERVAL_MS);
   }
 
   private boolean canRetry() {
-    return (retryCount < MAX_RETRIES);
+    int MAX_RETRIES = PreferencesMgr.get_max_live_stream_retries();
+
+    return ((MAX_RETRIES <= 0) || (retryCount < MAX_RETRIES));
   }
 
   private void cancelPendingRetry() {

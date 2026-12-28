@@ -38,6 +38,8 @@ public class PreferencesMgr {
     R.string.prefkey_seek_forward_ms_increment,
     R.string.prefkey_audio_volume_percent_increment,
     R.string.prefkey_audio_volume_boost_db_increment,
+    R.string.prefkey_max_live_stream_retries,
+    R.string.prefkey_live_stream_retry_ms_interval,
     R.string.prefkey_ts_extractor_timestamp_search_bytes_factor,
     R.string.prefkey_enable_tunneled_video_playback,
     R.string.prefkey_enable_hdmv_dts_audio_streams,
@@ -306,6 +308,36 @@ public class PreferencesMgr {
     ;
   }
 
+  private static int get_max_live_stream_retries(Context context, SharedPreferences prefs) {
+    return ((context == null) || (prefs == null))
+      ? getPrefInteger(
+          /* pref_key_id= */      R.string.prefkey_max_live_stream_retries,
+          /* default_value_id= */ R.integer.prefval_max_live_stream_retries
+        )
+      : getPrefInteger(
+          context,
+          prefs,
+          /* pref_key_id= */      R.string.prefkey_max_live_stream_retries,
+          /* default_value_id= */ R.integer.prefval_max_live_stream_retries
+        )
+    ;
+  }
+
+  private static int get_live_stream_retry_ms_interval(Context context, SharedPreferences prefs) {
+    return ((context == null) || (prefs == null))
+      ? getPrefInteger(
+          /* pref_key_id= */      R.string.prefkey_live_stream_retry_ms_interval,
+          /* default_value_id= */ R.integer.prefval_live_stream_retry_ms_interval
+        )
+      : getPrefInteger(
+          context,
+          prefs,
+          /* pref_key_id= */      R.string.prefkey_live_stream_retry_ms_interval,
+          /* default_value_id= */ R.integer.prefval_live_stream_retry_ms_interval
+        )
+    ;
+  }
+
   private static float get_ts_extractor_timestamp_search_bytes_factor(Context context, SharedPreferences prefs) {
     return ((context == null) || (prefs == null))
       ? getPrefFloat(
@@ -472,6 +504,8 @@ public class PreferencesMgr {
   private static int     seek_forward_ms_increment;
   private static float   audio_volume_percent_increment;
   private static float   audio_volume_boost_db_increment;
+  private static int     max_live_stream_retries;
+  private static int     live_stream_retry_ms_interval;
   private static float   ts_extractor_timestamp_search_bytes_factor;
   private static boolean enable_tunneled_video_playback;
   private static boolean enable_hdmv_dts_audio_streams;
@@ -504,6 +538,8 @@ public class PreferencesMgr {
     seek_forward_ms_increment                  = get_seek_forward_ms_increment(context, prefs);
     audio_volume_percent_increment             = get_audio_volume_percent_increment(context, prefs);
     audio_volume_boost_db_increment            = get_audio_volume_boost_db_increment(context, prefs);
+    max_live_stream_retries                    = get_max_live_stream_retries(context, prefs);
+    live_stream_retry_ms_interval              = get_live_stream_retry_ms_interval(context, prefs);
     ts_extractor_timestamp_search_bytes_factor = get_ts_extractor_timestamp_search_bytes_factor(context, prefs);
     enable_tunneled_video_playback             = get_enable_tunneled_video_playback(context, prefs);
     enable_hdmv_dts_audio_streams              = get_enable_hdmv_dts_audio_streams(context, prefs);
@@ -564,6 +600,16 @@ public class PreferencesMgr {
   public static float get_audio_volume_boost_db_increment() {
     initialize();
     return audio_volume_boost_db_increment;
+  }
+
+  public static int get_max_live_stream_retries() {
+    initialize();
+    return max_live_stream_retries;
+  }
+
+  public static int get_live_stream_retry_ms_interval() {
+    initialize();
+    return live_stream_retry_ms_interval;
   }
 
   public static float get_ts_extractor_timestamp_search_bytes_factor() {
@@ -855,6 +901,12 @@ public class PreferencesMgr {
       case R.string.prefkey_audio_volume_boost_db_increment :
         return setPrefFloat(context, editor, pref_key_id, /* old_value= */ audio_volume_boost_db_increment, raw_value);
 
+      case R.string.prefkey_max_live_stream_retries :
+        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ max_live_stream_retries, raw_value);
+
+      case R.string.prefkey_live_stream_retry_ms_interval :
+        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ live_stream_retry_ms_interval, raw_value);
+
       case R.string.prefkey_ts_extractor_timestamp_search_bytes_factor :
         return setPrefFloat(context, editor, pref_key_id, /* old_value= */ ts_extractor_timestamp_search_bytes_factor, raw_value);
 
@@ -936,6 +988,16 @@ public class PreferencesMgr {
 
       case R.string.prefkey_audio_volume_boost_db_increment : {
         audio_volume_boost_db_increment = get_audio_volume_boost_db_increment(context, prefs);
+        break;
+      }
+
+      case R.string.prefkey_max_live_stream_retries : {
+        max_live_stream_retries = get_max_live_stream_retries(context, prefs);
+        break;
+      }
+
+      case R.string.prefkey_live_stream_retry_ms_interval : {
+        live_stream_retry_ms_interval = get_live_stream_retry_ms_interval(context, prefs);
         break;
       }
 
@@ -1026,6 +1088,8 @@ public class PreferencesMgr {
     lines.add("seek-forward-ms-increment: %d");
     lines.add("audio-volume-percent-increment: %.4f");
     lines.add("audio-volume-boost-db-increment: %.4f");
+    lines.add("max-live-stream-retries: %d");
+    lines.add("live-stream-retry-ms-interval: %d");
     lines.add("ts-extractor-timestamp-search-bytes-factor: %.4f");
     lines.add("enable-tunneled-video-playback: %b");
     lines.add("enable-hdmv-dts-audio-streams: %b");
@@ -1047,6 +1111,8 @@ public class PreferencesMgr {
       seek_forward_ms_increment,
       audio_volume_percent_increment,
       audio_volume_boost_db_increment,
+      max_live_stream_retries,
+      live_stream_retry_ms_interval,
       ts_extractor_timestamp_search_bytes_factor,
       enable_tunneled_video_playback,
       enable_hdmv_dts_audio_streams,
