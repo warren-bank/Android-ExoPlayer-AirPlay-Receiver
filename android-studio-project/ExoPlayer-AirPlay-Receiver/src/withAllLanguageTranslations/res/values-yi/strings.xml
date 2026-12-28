@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">ווען ווייניקער ווי 100%, פֿאַרגרעסערונג פֿון פֿאַרנעם..</string>
   <string name="pref_audio_volume_boost_db_increment_title">אוידיאָ־וואָליום פֿאַרגרעסערונג (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">ווען בײַ 100%, פֿאַרשטאַרקונג־צוגאָב..</string>
+  <string name="pref_max_live_stream_retries_title">מאַקסס לעבעדיקע סטרימינג־פּרוּוון</string>
+  <string name="pref_max_live_stream_retries_summary">שפּרינגען צום נעקסטן ווידעא אין דער ריי נאָך אַזוי פֿיל נעצווערק־פֿעלער, אָדער 0 צו אומבאַגרענעצט ווידערפּרוּוון..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">איבערפּרוּוו־אינטערוואַל פֿאַר לעבעדיקן סטרימינג (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">צײַט צווישן יעדן ווידער־פּרוּוו..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">פֿאַקטאָר x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">פֿאַרמערקונגס־פֿאַקטאָר צו אָנווענדן אַ רעלאַטיווע אָנפּאַסונג..</string>
   <string name="pref_enable_tunneled_video_playback_title">שפּור־טונעלירונג</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">కంటే తక్కువ అయినప్పుడు 100%, పరిమాణ పెరుగుదల..</string>
   <string name="pref_audio_volume_boost_db_increment_title">ఆడియో వాల్యూమ్ పెంపు (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">ఎప్పుడు వద్ద 100%, అభివృద్ధి పెరుగుదల..</string>
+  <string name="pref_max_live_stream_retries_title">గరిష్ట ప్రత్యక్ష ప్రసార పునఃప్రయత్నాలు</string>
+  <string name="pref_max_live_stream_retries_summary">ఇన్ని నెట్‌వర్క్ లోపాలు తర్వాత క్యూలో తదుపరి వీడియోకు స్కిప్ చేయండి, లేదా అనంతంగా పునఃప్రయత్నించడానికి 0 నమోదు చేయండి..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">లైవ్ స్ట్రీమ్ పునఃయత్న వ్యవధి (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">ప్రతి పునఃప్రయత్నం మధ్య సమయం..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">కారకం x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">సాపేక్ష సర్దుబాటును వర్తింపజేయడానికి గుణకం..</string>
   <string name="pref_enable_tunneled_video_playback_title">ట్రాక్ టన్నలింగ్</string>

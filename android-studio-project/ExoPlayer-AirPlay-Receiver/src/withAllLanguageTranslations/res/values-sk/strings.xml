@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">ak je menšie ako 100%, prírastok objemu..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Krok zvýšenia hlasitosti zvuku (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">keď je v 100%, prírastok zosilnenia..</string>
+  <string name="pref_max_live_stream_retries_title">Maximálny počet pokusov o živé vysielanie</string>
+  <string name="pref_max_live_stream_retries_summary">prejsť na ďalšie video v poradí po toľkých sieťových chybách, alebo 0 – opakovať pokusy donekonečna..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Interval opakovania pri živom prenose (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">čas medzi jednotlivými pokusmi o opätovné vykonanie..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">multiplikátor na uplatnenie relatívnej úpravy..</string>
   <string name="pref_enable_tunneled_video_playback_title">Vŕtanie železničných tunelov</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">जब से कम 100%, आयतन वृद्धि..</string>
   <string name="pref_audio_volume_boost_db_increment_title">ऑडियो वॉल्यूम वृद्धि (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">जब पर 100%, प्रवर्धन वृद्धि..</string>
+  <string name="pref_max_live_stream_retries_title">मैक्स लाइव स्ट्रीम पुनः प्रयास</string>
+  <string name="pref_max_live_stream_retries_summary">इतनी नेटवर्क त्रुटियों के बाद कतार में अगले वीडियो पर जाएं, या 0 पर अनिश्चित काल तक फिर से प्रयास करें..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">लाइव स्ट्रीम पुनः प्रयास अंतराल (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">प्रत्येक पुनः प्रयास के बीच का समय..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">कारक x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">सापेक्ष समायोजन लागू करने के लिए गुणन कारक..</string>
   <string name="pref_enable_tunneled_video_playback_title">ट्रैक सुरंगिंग</string>

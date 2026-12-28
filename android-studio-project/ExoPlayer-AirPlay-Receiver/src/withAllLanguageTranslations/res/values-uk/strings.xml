@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">коли менше ніж 100%, приріст обсягу..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Крок збільшення гучності звуку (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">коли в 100%, приріст ампліфікації..</string>
+  <string name="pref_max_live_stream_retries_title">Максимальна кількість спроб підключення до прямої трансляції</string>
+  <string name="pref_max_live_stream_retries_summary">перейти до наступного відео в черзі після такої кількості мережевих помилок або ввести 0, щоб повторювати спробу нескінченно..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Інтервал повторної спроби під час прямої трансляції (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">час між кожною спробою повтору..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">фактор x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">коефіцієнт множення для застосування відносної корекції..</string>
   <string name="pref_enable_tunneled_video_playback_title">Прокладання залізничних тунелів</string>

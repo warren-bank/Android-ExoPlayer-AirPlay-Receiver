@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">زمانی که کمتر از 100%, افزایش حجم..</string>
   <string name="pref_audio_volume_boost_db_increment_title">افزایش گام‌دار حجم صدا (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">وقتی در 100%, افزایش تقویت..</string>
+  <string name="pref_max_live_stream_retries_title">حداکثر تکرارهای پخش زنده</string>
+  <string name="pref_max_live_stream_retries_summary">جهش به ویدیوی بعدی در صف پس از این تعداد خطای شبکه، یا ۰ برای تلاش مجدد نامحدود..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">فاصله زمانی تلاش مجدد پخش زنده (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">زمان بین هر تلاش برای تکرار..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">عامل x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">ضریب برای اعمال تعدیل نسبی..</string>
   <string name="pref_enable_tunneled_video_playback_title">تونل‌زنی مسیر</string>

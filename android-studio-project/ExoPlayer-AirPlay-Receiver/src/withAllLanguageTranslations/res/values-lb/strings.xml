@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">wann manner wéi 100%, Volumenzousaz..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Erhéijung vum Audio-Volumen (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">wann bei 100%, Verstäerkungszousaz..</string>
+  <string name="pref_max_live_stream_retries_title">Max Live-Stream Widderhuelungen</string>
+  <string name="pref_max_live_stream_retries_summary">Sprang op dat nächst Video an der Warteschlaang no esou vill Netzwierkfeeler, oder op 0 fir onbestëmmt nees ze probéieren..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervall fir de Live-Stream nei ze probéieren (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Zäit tëscht all Widderhuelungsversich..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Multiplikatiounsfaktor fir eng relativ Upassung unzewenden..</string>
   <string name="pref_enable_tunneled_video_playback_title">Trassentunneléierung</string>

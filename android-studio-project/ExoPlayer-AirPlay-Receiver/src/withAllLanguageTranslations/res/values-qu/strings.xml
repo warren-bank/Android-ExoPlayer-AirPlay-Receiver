@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">mana hunt\'a kachkaspa 100%, Tupun yapakuy..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Uyarina Kallpata Wicharichiy (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">maypi kachkaspa 100%, Kallpachay yapay..</string>
+  <string name="pref_max_live_stream_retries_title">Max Kawsaypi Qhawachiy Kutichiykuna</string>
+  <string name="pref_max_live_stream_retries_summary">Kay achka llikapi pantaykunamanta qhipaman qatiq videoman saltay, utaq 0-man wiñaypaq yapamanta kallpachanapaq..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Kawsaylla Qhawachiy Musuqmanta Kallpachana Chawpi Pacha (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Sapa musuqmanta kallpachakuy chawpipi pacha..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Ruruchiq x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Tupachina yupay, huk tupachisqa allichayta churaykunapaq..</string>
   <string name="pref_enable_tunneled_video_playback_title">Ñan T\'uquy</string>

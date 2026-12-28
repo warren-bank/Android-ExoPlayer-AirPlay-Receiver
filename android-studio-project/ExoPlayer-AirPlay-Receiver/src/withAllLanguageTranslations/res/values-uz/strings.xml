@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">kamroq bo\'lganda 100%, hajmning oshishi..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Audio ovoz balandligini oshirish (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">qachon at 100%, kuchaytirish o\'sishi..</string>
+  <string name="pref_max_live_stream_retries_title">Max jonli efirni qayta ko\'rishlar</string>
+  <string name="pref_max_live_stream_retries_summary">Bu qadar tarmoq xatolaridan so\'ng navbatdagi videoga o\'tish yoki 0 ga belgilab cheksiz qayta urinish..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Jonli efirni qayta urinish oralig\'i (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">har bir qayta urinish urinishlari orasidagi vaqt..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">omil x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">nisbiy tuzatishni qo\'llash uchun ko\'paytirish omili..</string>
   <string name="pref_enable_tunneled_video_playback_title">Yo\'l tunnellash</string>

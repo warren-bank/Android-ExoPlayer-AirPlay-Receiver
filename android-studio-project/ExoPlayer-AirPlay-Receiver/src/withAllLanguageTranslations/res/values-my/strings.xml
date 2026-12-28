@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">နည်းသောအခါ 100%, ပမာဏ တိုးခြင်း..</string>
   <string name="pref_audio_volume_boost_db_increment_title">အသံထွက်အဆင့် တိုးမြှင့်ခြင်း (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">အချိန်မှာ 100%, တိုးမြှင့်မှု တိုးတက်မှု..</string>
+  <string name="pref_max_live_stream_retries_title">မက်စ် လိုက်ဗ် စထရီမ် ပြန်လည်ကြည့်ရှုမှုများ</string>
+  <string name="pref_max_live_stream_retries_summary">ကွန်ယက်အမှားများ အရေအတွက် ပြီးနောက် စောင့်ကြည့်စာရင်းရှိ နောက်ဗီဒီယိုသို့ ကျော်သွားမည်၊ သို့မဟုတ် အကန့်အသတ်မဲ့ ပြန်ကြိုးစားရန် 0 ကိုရွေးချယ်နိုင်သည်။..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">တိုက်ရိုက်ထုတ်လွှင့် ပြန်ကြိုးစားအကြားကာလ (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">တစ်ကြိမ်ချင်း ပြန်လည်ကြိုးစားမှုကြား အချိန်..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">အချက်၊ အကြောင်းရင်း၊ အကြောင်းအရာ၊ အချက်အလက်၊ အကြောင်းကြောင်း၊ အကြောင်းအ x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">ဆက်စပ်ပြင်ဆင်မှုတစ်ခုကို လျှောက်ရန် မြှောက်ကိန်း..</string>
   <string name="pref_enable_tunneled_video_playback_title">လမ်းကြောင်းတူးဖော်ခြင်း</string>

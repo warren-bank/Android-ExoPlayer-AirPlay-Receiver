@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">gutxiago denean 100%, bolumenaren igoera..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Audio bolumena handitzeko igoera (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">noiz at 100%, amplifikazio-gehikuntza..</string>
+  <string name="pref_max_live_stream_retries_title">Max Live Stream Berrabiarazteak</string>
+  <string name="pref_max_live_stream_retries_summary">Sare-errore hainbeste ondoren ilarako hurrengo bideoa salto egin, edo 0 berrabiatzeko mugagabean..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Zuzeneko emankizunaren berriro saiatzeko tartea (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">saio berri bakoitzaren arteko denbora..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktore x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Erlaziozko egokitzapena aplikatzeko biderketa-faktorea..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tunelatze-ibilbidea</string>

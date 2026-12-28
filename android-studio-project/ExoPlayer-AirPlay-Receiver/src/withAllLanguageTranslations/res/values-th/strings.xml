@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">เมื่อน้อยกว่า 100%, การเพิ่มปริมาณ..</string>
   <string name="pref_audio_volume_boost_db_increment_title">การเพิ่มระดับเสียงทีละขั้น (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">เมื่ออยู่ที่ 100%, การเพิ่มระดับการขยาย..</string>
+  <string name="pref_max_live_stream_retries_title">จำนวนครั้งลองใหม่สูงสุดสำหรับการถ่ายทอดสด</string>
+  <string name="pref_max_live_stream_retries_summary">ข้ามไปยังวิดีโอถัดไปในคิวหลังจากเกิดข้อผิดพลาดเครือข่ายจำนวนนี้ หรือตั้งเป็น 0 เพื่อลองใหม่ไม่จำกัดครั้ง..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">ช่วงเวลาพักระหว่างการลองใหม่สำหรับการถ่ายทอดสด (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">เวลาที่เว้นระหว่างแต่ละครั้งที่ลองใหม่..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">ปัจจัย x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">ปัจจัยการคูณเพื่อปรับค่าให้สอดคล้องกับสัดส่วน..</string>
   <string name="pref_enable_tunneled_video_playback_title">การขุดอุโมงค์รถไฟ</string>

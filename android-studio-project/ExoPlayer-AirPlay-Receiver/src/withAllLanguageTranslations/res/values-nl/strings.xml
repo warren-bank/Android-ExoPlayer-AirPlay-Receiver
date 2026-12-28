@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">wanneer minder dan 100%, volumetoename..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Stapgrootte voor het verhogen van het geluidsvolume (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">wanneer op 100%, versterkingsstap..</string>
+  <string name="pref_max_live_stream_retries_title">Maximaal aantal pogingen voor livestream</string>
+  <string name="pref_max_live_stream_retries_summary">ga na dit aantal netwerkfouten door naar de volgende video in de wachtrij, of stel 0 in om het onbeperkt opnieuw te proberen..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Interval voor het opnieuw proberen van livestreams (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">tijd tussen elke nieuwe poging..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">factor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">vermenigvuldigingsfactor om een relatieve aanpassing toe te passen..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tunnelbouw</string>

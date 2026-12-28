@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">når der er mindre end 100%, volumenforøgelse..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Stigning i lydstyrken (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">når man er i 100%, forstærkningsstigning..</string>
+  <string name="pref_max_live_stream_retries_title">Maks. antal forsøg på live-streaming</string>
+  <string name="pref_max_live_stream_retries_summary">Gå videre til næste video i køen efter dette antal netværksfejl, eller indtast 0 for at fortsætte med at prøve på ubestemt tid..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Interval for gentagelse af livestream (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">tiden mellem hvert nyt forsøg..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">multiplikationsfaktor til at foretage en relativ justering..</string>
   <string name="pref_enable_tunneled_video_playback_title">Sporboring</string>

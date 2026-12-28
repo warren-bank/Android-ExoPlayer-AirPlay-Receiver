@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">കുറവായിരിക്കുമ്പോൾ 100%, അളവ് വർദ്ധനവ്..</string>
   <string name="pref_audio_volume_boost_db_increment_title">ഓഡിയോ വോളിയം വർദ്ധിപ്പിക്കുക (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">എപ്പോൾ 100%, വർദ്ധനവ്..</string>
+  <string name="pref_max_live_stream_retries_title">മാക്സ് ലൈവ് സ്ട്രീം വീണ്ടും</string>
+  <string name="pref_max_live_stream_retries_summary">ഇത്രയധികം നെറ്റ്‌വർക്ക് പിശകുകൾക്ക് ശേഷം ക്യൂവിലെ അടുത്ത വീഡിയോയിലേക്ക് ചാടുക, അല്ലെങ്കിൽ അനന്തമായി വീണ്ടും ശ്രമിക്കുന്നതിന് 0 അമർത്തുക..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">ലൈവ് സ്ട്രീം വീണ്ടും ശ്രമിക്കാനുള്ള ഇടവേള (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">ഓരോ പുനരാവർത്തന ശ്രമങ്ങൾക്കിടയിലുള്ള സമയം..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">ഘടകം x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">ആപേക്ഷിക ക്രമീകരണം വരുത്താനുള്ള ഗുണന ഘടകം..</string>
   <string name="pref_enable_tunneled_video_playback_title">ട്രാക്ക് തുരന്നുള്ള യാത്ര</string>

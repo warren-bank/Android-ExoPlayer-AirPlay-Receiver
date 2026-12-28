@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">khi nhỏ hơn 100%, sự gia tăng thể tích..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Mức tăng âm lượng (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">khi ở 100%, bước tăng cường..</string>
+  <string name="pref_max_live_stream_retries_title">Số lần thử lại tối đa khi phát trực tiếp</string>
+  <string name="pref_max_live_stream_retries_summary">bỏ qua video này và chuyển sang video tiếp theo trong danh sách chờ sau khi xảy ra số lần lỗi mạng này, hoặc nhập 0 để thử lại vô thời hạn..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Khoảng thời gian thử lại phát trực tiếp (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">thời gian giữa mỗi lần thử lại..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">yếu tố x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">hệ số nhân để thực hiện điều chỉnh tương đối..</string>
   <string name="pref_enable_tunneled_video_playback_title">Đào hầm đường sắt</string>

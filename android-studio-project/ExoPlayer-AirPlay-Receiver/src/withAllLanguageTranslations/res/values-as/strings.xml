@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">যেতিয়া কম 100%, পৰিমাণ বৃদ্ধি..</string>
   <string name="pref_audio_volume_boost_db_increment_title">অডিঅ\' ভলিউম বৃদ্ধি (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">যেতিয়া 100%, বৰ্ধন বৃদ্ধি..</string>
+  <string name="pref_max_live_stream_retries_title">সৰ্বাধিক লাইভ ষ্ট্ৰীম পুনৰাবৃত্তি</string>
+  <string name="pref_max_live_stream_retries_summary">ইমানবোৰ নেটৱৰ্ক ত্ৰুটিৰ পিছত শৃংখলাত থকা পৰৱৰ্তী ভিডিঅ\'লৈ যাওক, বা অসীমভাৱে পুনৰ চেষ্টা কৰিবলৈ ০..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">লাইভ ষ্ট্ৰীম পুনৰ চেষ্টাৰ ব্যৱধান (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">প্ৰতিটো পুনৰ প্ৰচেষ্টাৰ মাজৰ সময়..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">তত্ব x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">আপেক্ষিক সালসলনি প্ৰয়োগ কৰিবলৈ গুণক..</string>
   <string name="pref_enable_tunneled_video_playback_title">ট্ৰেক সুৰংগীকৰণ</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">pan fo llai na 100%, cynydd cyfaint..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Cynyddu lefel sain (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">pan yn 100%, cynydd amlhau..</string>
+  <string name="pref_max_live_stream_retries_title">Ail-ddarllediadau Ffrydio Byw Max</string>
+  <string name="pref_max_live_stream_retries_summary">Neidio i\'r fideo nesaf yn y ciw ar ôl cymaint o gamgymeriadau rhwydwaith, neu 0 i ail-geisio amhenodol..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Cyfnod Ail-geisio Ffrydio Byw (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">amser rhwng pob ymgais ail-geisio..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">ffactor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">ffactor lluosiad i gymhwyso addasiad cymharol..</string>
   <string name="pref_enable_tunneled_video_playback_title">Twnelu Traciau</string>

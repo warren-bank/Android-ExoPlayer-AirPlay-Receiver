@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">כאשר פחות מ- 100%, תוספת נפח..</string>
   <string name="pref_audio_volume_boost_db_increment_title">עלייה בעוצמת השמע (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">כאשר ב- 100%, תוספת הגברה..</string>
+  <string name="pref_max_live_stream_retries_title">מספר הניסיונות המרבי לשידור חי</string>
+  <string name="pref_max_live_stream_retries_summary">לעבור לסרטון הבא בתור לאחר מספר זה של שגיאות רשת, או 0 כדי לנסות שוב ללא הגבלת זמן..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">מרווח זמן בין ניסיונות חוזרים בשידור חי (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">הזמן שבין כל ניסיון חוזר..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">גורם x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">מקדם הכפלה לצורך ביצוע התאמה יחסית..</string>
   <string name="pref_enable_tunneled_video_playback_title">חפירת מנהרות מסילה</string>

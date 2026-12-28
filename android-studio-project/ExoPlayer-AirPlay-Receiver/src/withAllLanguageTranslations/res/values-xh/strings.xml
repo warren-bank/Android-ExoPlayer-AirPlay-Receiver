@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">xa ingaphantsi kwe 100%, Ukunyuka komthamo..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Ukunyusa ivolyum yesandi (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">xa ukwi 100%, Ukwanda kokwandisa..</string>
+  <string name="pref_max_live_stream_retries_title">Max Ukuphindaphinda Kwisithombe Esiphilayo</string>
+  <string name="pref_max_live_stream_retries_summary">Tsibela kwividiyo elandelayo kuluhlu lweevidiyo emva kweziphoso zenethiwekhi ezininzi kangaka, okanye u-0 ukuze uzame kwakhona ngonaphakade..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Isithuba sokuphinda uzame ukusasaza ngqo (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">ixesha phakathi komzamo ngamnye wokuphinda uzame..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Isizathu x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Isibonelelo sokuphinda-phinda esisetyenziselwa ulungiso oluxhomekeke kwesinye...</string>
   <string name="pref_enable_tunneled_video_playback_title">Ukumbiwa kwemigodi yezikhululo zikaloliwe</string>

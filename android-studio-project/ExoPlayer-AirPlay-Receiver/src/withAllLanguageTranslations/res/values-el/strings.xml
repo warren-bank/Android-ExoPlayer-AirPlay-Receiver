@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">όταν είναι μικρότερο από 100%, αύξηση όγκου..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Αύξηση έντασης ήχου κατά βήματα (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">όταν βρίσκεται στο 100%, αύξηση της ενίσχυσης..</string>
+  <string name="pref_max_live_stream_retries_title">Μέγιστος αριθμός επαναλήψεων ζωντανής μετάδοσης</string>
+  <string name="pref_max_live_stream_retries_summary">μετά από τόσα σφάλματα δικτύου, μετάβαση στο επόμενο βίντεο της ουράς, ή 0 για επανάληψη της προσπάθειας επ’ αόριστον..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Διάστημα επανάληψης ζωντανής μετάδοσης (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">χρονικό διάστημα μεταξύ κάθε νέας προσπάθειας..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">παράγοντας x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">συντελεστής πολλαπλασιασμού για την εφαρμογή σχετικής προσαρμογής..</string>
   <string name="pref_enable_tunneled_video_playback_title">Διάνοιξη σήραγγας</string>

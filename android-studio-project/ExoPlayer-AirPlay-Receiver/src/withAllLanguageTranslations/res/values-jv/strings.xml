@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">nalika kurang saka 100%, panambahan volume..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Nambah volume swara audio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">nalika ing 100%, paningkatan penguatan..</string>
+  <string name="pref_max_live_stream_retries_title">Max Live Stream Ulang</string>
+  <string name="pref_max_live_stream_retries_summary">lompat menyang video sabanjure ing antrian sawise pirang-pirang kesalahan jaringan iki, utawa 0 kanggo nyoba maneh tanpa wates..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Jarak Wektu Coba Maneh Siaran Langsung (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">wektu antarane saben upaya nyoba maneh..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">faktor pangali kanggo nerapake panyesuaian relatif..</string>
   <string name="pref_enable_tunneled_video_playback_title">Pamboran Terowongan</string>

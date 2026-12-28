@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">rehefa latsaky ny 100%, fitomboan\'ny habetsahana..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Fampitomboana ny feon\'ny feo (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">rehefa any 100%, fitomboan\'ny fanamafisana..</string>
+  <string name="pref_max_live_stream_retries_title">Famerinana Mivantana Farany</string>
+  <string name="pref_max_live_stream_retries_summary">Mandalo any amin\'ny horonantsary manaraka ao anaty filaharana aorian\'ny isan\'ny hadisoana tambajotra ity, na 0 mba hanandramana indray tsy voafetra..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Elanelam-pamerina fandefasana mivantana (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Fotoana eo anelanelan\'ny andrana famerenana tsirairay..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">antony x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">sanda fampitomboana ampiharina amin\'ny fanitsiana ara-pifandraisana..</string>
   <string name="pref_enable_tunneled_video_playback_title">Fandavahana lalankely</string>

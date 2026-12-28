@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">kur më pak se 100%, Rritje e vëllimit..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Rritja e volumit të audios (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">kur në 100%, rritje e amplifikimit..</string>
+  <string name="pref_max_live_stream_retries_title">Rishikime maksimale të transmetimit të drejtpërdrejtë</string>
+  <string name="pref_max_live_stream_retries_summary">Shko te videoja tjetër në radhë pas këtij numri gabimesh rrjeti, ose 0 për të provuar përsëri pafundësisht..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervali i përsëritjes së transmetimit të drejtpërdrejtë (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">koha midis çdo përpjekjeje për ripërsëritje..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">faktor shumëzimi për të aplikuar një rregullim relativ..</string>
   <string name="pref_enable_tunneled_video_playback_title">Gërmimi i tunelit</string>

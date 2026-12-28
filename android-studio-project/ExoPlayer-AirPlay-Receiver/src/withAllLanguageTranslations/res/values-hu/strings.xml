@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">ha kevesebb, mint 100%, mennyiségnövekedés..</string>
   <string name="pref_audio_volume_boost_db_increment_title">A hangerő növelésének lépése (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">amikor 100%, erősítési lépés..</string>
+  <string name="pref_max_live_stream_retries_title">Maximális élő közvetítés-újrapróbálkozások száma</string>
+  <string name="pref_max_live_stream_retries_summary">ennyi hálózati hiba után ugorj a sorban következő videóra, vagy állítsd be 0-ra a végtelen újrapróbálkozáshoz..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Az élő közvetítés újrapróbálási időköz (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">az egyes újrapróbálkozások közötti idő..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">tényező x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">szorzó, amelynek segítségével a relatív kiigazítás végrehajtható..</string>
   <string name="pref_enable_tunneled_video_playback_title">Pálya-alagútépítés</string>

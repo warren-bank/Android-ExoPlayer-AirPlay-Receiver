@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">երբ պակաս է 100%, ծավալային ավելացում..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Ձայնի ծավալը մեծացնել (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">երբ at-ում 100%, ուժեղացման ավելացում..</string>
+  <string name="pref_max_live_stream_retries_title">Մաքսի ուղիղ եթերի կրկնարկումները</string>
+  <string name="pref_max_live_stream_retries_summary">անցնել հերթում հաջորդ տեսանյութին այսքան ցանցային սխալներից հետո, կամ 0՝ անժամկետ կրկին փորձելու համար..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Ուղիղ հեռարձակման կրկնման միջակայք (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">յուրաքանչյուր կրկնակի փորձի միջև ժամանակը..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">գործոն x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Հարաբերական շտկման կիրառման բազմապատկիչ գործակից..</string>
   <string name="pref_enable_tunneled_video_playback_title">Թունելավորում</string>

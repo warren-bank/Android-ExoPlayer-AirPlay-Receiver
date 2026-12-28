@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">当小于 100%, 卷增量..</string>
   <string name="pref_audio_volume_boost_db_increment_title">音量提升增量 (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">当……时 100%, 扩增增量..</string>
+  <string name="pref_max_live_stream_retries_title">Max 直播重试次数</string>
+  <string name="pref_max_live_stream_retries_summary">发生指定次数的网络错误后跳至队列中的下一段视频，或输入 0 以无限次重试..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">直播重试间隔 (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">每次重试之间的间隔时间..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">因子 x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">用于进行相对调整的乘数..</string>
   <string name="pref_enable_tunneled_video_playback_title">轨道隧道施工</string>

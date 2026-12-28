@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">यदा अल्पतरम् 100%, परिमाणवृद्धिः..</string>
   <string name="pref_audio_volume_boost_db_increment_title">ध्वनि-स्तरवृद्धिकरणम् (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">यदा 100%, वर्धनवृद्धिः..</string>
+  <string name="pref_max_live_stream_retries_title">अधिकतमं प्रत्यक्षप्रसारणपुनरावर्तनानि</string>
+  <string name="pref_max_live_stream_retries_summary">एतेषु जालदोषेषु अनन्तरम् पङ्क्त्यां स्थितं अनन्तरं चलच्चित्रं गच्छतु, अथवा शून्ये अनन्तपर्यन्तं पुनःप्रयत्नं कुर्वीत।..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">प्रत्यक्षप्रसारणपुनरारम्भविरामः (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">प्रत्येकपुनरावर्तनप्रयत्नयोः मध्ये समयः..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">कारकः x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">सापेक्षसमायोजनार्थं गुणकः..</string>
   <string name="pref_enable_tunneled_video_playback_title">मार्गसुरङ्गकरणम्</string>

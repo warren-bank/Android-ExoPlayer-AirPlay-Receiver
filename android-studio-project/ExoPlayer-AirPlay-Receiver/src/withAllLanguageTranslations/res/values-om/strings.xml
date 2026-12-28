@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">yeroo xiqqaa ta\'u 100%, Daballii hamma..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Sadarkaa Sagalee Guddisuu (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">yeroo 100%, Daballii guddisuu..</string>
+  <string name="pref_max_live_stream_retries_title">Maxxansa Kallattii Kana Irra Deebi\'uu</string>
+  <string name="pref_max_live_stream_retries_summary">Dogoggora neetworkii hedduu kana booda viidiyoo itti aanu gara hiriiraatti utaali, yookaan 0tti deebi\'ii yeroo hin murtoofneef irra deebi\'ii yaali..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Yeroo Gidduu Yaalii Tamsaasa Kallattii (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Yeroo gidduu yaalii irra deebii tokkoon tokkoo..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Sababa x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Hamma guddinaa sirreeffama wal-madaalawaa raawwachuuf..</string>
   <string name="pref_enable_tunneled_video_playback_title">Daandii Boollessuu</string>

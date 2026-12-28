@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">bu néewee 100%, Yokkuteg volim..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Yokk kàttanug baat bi (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">bu nekkee ca 100%, Yokkteg yokkute..</string>
+  <string name="pref_max_live_stream_retries_title">Max Dàlluwaat ci Émission en Direct</string>
+  <string name="pref_max_live_stream_retries_summary">Dem ci video bi ci topp ci liste bi ginnaaw yenn njuumtey réseau, walla 0 ngir jéemaat ba fàww..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Diggante ngir jéemaat ci wisaare bi (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Jamono diggante jéem-jéem bu nekk..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Cër, sabab, wàll x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Lim bu ñuy yokke ngir defaral ab jublu..</string>
   <string name="pref_enable_tunneled_video_playback_title">Gëstu yooni suuf</string>

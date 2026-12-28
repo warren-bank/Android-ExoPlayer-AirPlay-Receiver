@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">عندما يكون أقل من 100%, زيادة الحجم..</string>
   <string name="pref_audio_volume_boost_db_increment_title">زيادة مستوى صوت الصوت (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">عندما تكون في 100%, زيادة التضخيم..</string>
+  <string name="pref_max_live_stream_retries_title">الحد الأقصى لمحاولات إعادة البث المباشر</string>
+  <string name="pref_max_live_stream_retries_summary">الانتقال إلى الفيديو التالي في قائمة الانتظار بعد حدوث هذا العدد من أخطاء الشبكة، أو إدخال الرقم 0 لإعادة المحاولة إلى ما لا نهاية..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">الفاصل الزمني لإعادة محاولة البث المباشر (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">الفترة الزمنية بين كل محاولة إعادة..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">عامل x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">معامل الضرب اللازم لتطبيق تعديل نسبي..</string>
   <string name="pref_enable_tunneled_video_playback_title">حفر الأنفاق</string>

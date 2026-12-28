@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">loko ku ri ehansi ka 100%, Ku engeteleka ka vholumu..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Ku engetela vholumu ya mpfumawulo (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">loko eka 100%, Ku engetela ka ku kurisa..</string>
+  <string name="pref_max_live_stream_retries_title">Max Vuyelela Vuhaxi bya le Xikarhi</string>
+  <string name="pref_max_live_stream_retries_summary">Tlulela eka vhidiyo leyi landzelaka endzhaku ka swihoxo swa netiweke swa nhlayo leyi, kumbe 0 ku ringeta nakambe nkarhi hinkwawo..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Nkarhi wa ku ringeta nakambe ku haxa hi ku kongoma (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Nkarhi exikarhi ka ringeto rin\'wana na rin\'wana ro tlhela..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Xiyenge, Xivangelo, Xikongomelo x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Xikalo xo andzisa xo tirhisa ku lulamisa hi ku ya hi vuxaka..</string>
   <string name="pref_enable_tunneled_video_playback_title">Ku cela mimbovo ya switimela</string>

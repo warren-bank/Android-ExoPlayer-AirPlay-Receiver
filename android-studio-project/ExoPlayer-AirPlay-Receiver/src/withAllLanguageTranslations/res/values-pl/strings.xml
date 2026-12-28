@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">gdy mniej niż 100%, przyrost objętości..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Przyrost zwiększenia głośności dźwięku (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">gdy w 100%, przyrost wzmocnienia..</string>
+  <string name="pref_max_live_stream_retries_title">Maksymalna liczba ponownych prób transmisji na żywo</string>
+  <string name="pref_max_live_stream_retries_summary">przejdź do następnego filmu w kolejce po wystąpieniu określonej liczby błędów sieciowych lub wpisz 0, aby ponawiać próbę w nieskończoność..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Odstęp czasu między kolejnymi próbami transmisji na żywo (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">czas między kolejnymi próbami ponownego wykonania..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">czynnik x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">współczynnik mnożny służący do zastosowania korekty względnej..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tunelowanie torów</string>

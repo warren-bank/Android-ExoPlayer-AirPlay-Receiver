@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">quando for inferior a 100%, incremento de volume..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Aumento do volume de áudio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">quando estiver em 100%, incremento de amplificação..</string>
+  <string name="pref_max_live_stream_retries_title">Número máximo de tentativas de transmissão em direto</string>
+  <string name="pref_max_live_stream_retries_summary">passar para o próximo vídeo da fila após este número de erros de rede, ou 0 para tentar novamente indefinidamente..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervalo entre tentativas de transmissão em direto (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">intervalo de tempo entre cada tentativa de repetição..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">fator x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">fator de multiplicação para aplicar um ajustamento relativo..</string>
   <string name="pref_enable_tunneled_video_playback_title">Perfuração de túneis ferroviários</string>

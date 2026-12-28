@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">kapag mas mababa kaysa 100%, pagtaas ng dami..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Pagtaas ng lakas ng tunog ng audio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">kapag sa 100%, pagtaas ng pagpapalakas..</string>
+  <string name="pref_max_live_stream_retries_title">Pinakamaraming muling pagsasahimpapawid ng live stream</string>
+  <string name="pref_max_live_stream_retries_summary">Lumaktaw sa susunod na video sa pila pagkatapos ng ganitong karaming network error, o 0 para muling subukan nang walang katapusan..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Pagitan ng muling pagtatangkang mag-live stream (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">panahon sa pagitan ng bawat pagtatangkang muling subukan..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">salik x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">salik ng pagdodoble para magpatupad ng relatibong pagsasaayos..</string>
   <string name="pref_enable_tunneled_video_playback_title">Pagtatagos ng lagusan</string>

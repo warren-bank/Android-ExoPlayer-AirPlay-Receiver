@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">kiam malpli ol 100%, volumpliiĝo..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Pliigo de la aŭdvolumeno (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">kiam ĉe 100%, pligrandiga pliiĝo..</string>
+  <string name="pref_max_live_stream_retries_title">Max Retaj Reelsendoj</string>
+  <string name="pref_max_live_stream_retries_summary">Salti al la sekva video en la vico post ĉi tiom da ret-eraroj, aŭ 0 por senfine re-provi..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervalo por re-provi vivan elsendon (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">tempo inter ĉiu riprovo..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktoro x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">multiplikiga faktoro por apliki relativan alĝustigon..</string>
   <string name="pref_enable_tunneled_video_playback_title">Traka tunelado</string>

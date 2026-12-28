@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">când este mai mic decât 100%, creșterea volumului..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Creșterea treptată a volumului audio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">când se află la 100%, creșterea amplificării..</string>
+  <string name="pref_max_live_stream_retries_title">Numărul maxim de încercări de redare în direct</string>
+  <string name="pref_max_live_stream_retries_summary">treci la următorul videoclip din coadă după atâtea erori de rețea, sau 0 pentru a încerca din nou la nesfârșit..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervalul dintre încercările de reconectare la transmisia live (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">intervalul de timp dintre fiecare încercare de reluare..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">factor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">factor de multiplicare pentru aplicarea unei ajustări relative..</string>
   <string name="pref_enable_tunneled_video_playback_title">Săparea tunelurilor feroviare</string>

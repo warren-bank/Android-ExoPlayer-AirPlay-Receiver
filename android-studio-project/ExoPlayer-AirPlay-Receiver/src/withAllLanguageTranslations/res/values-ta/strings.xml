@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">குறைவாக இருக்கும்போது 100%, அளவு அதிகரிப்பு..</string>
   <string name="pref_audio_volume_boost_db_increment_title">ஒலி அளவை கூட்டவும் (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">எப்போது எங்கே 100%, பெருக்க அதிகரிப்பு..</string>
+  <string name="pref_max_live_stream_retries_title">மேக்ஸ் லைவ் ஸ்ட்ரீம் மீண்டும் முயற்சிகள்</string>
+  <string name="pref_max_live_stream_retries_summary">இத்தனை நெட்வொர்க் பிழைகளுக்குப் பிறகு வரிசையில் உள்ள அடுத்த வீடியோவுக்குச் செல்க, அல்லது 0-க்கு காலவரையின்றி மீண்டும் முயற்சிக்கவும்..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">நேரடி ஒளிபரப்பு மீண்டும் முயற்சி இடைவெளி (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">ஒவ்வொரு மறுமுயற்சி முயற்சிக்கும் இடையிலான நேரம்..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">காரணி x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">சார்புத் திருத்தத்தைச் செய்யப் பெருக்கீட்டு காரணி..</string>
   <string name="pref_enable_tunneled_video_playback_title">பாதை சுரங்கம்</string>

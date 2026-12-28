@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">wenn weniger als 100%, Lautstärkeschritt..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Schrittweite der Lautstärkenanhebung (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">wenn man bei 100%, Amplifikationsinkrement..</string>
+  <string name="pref_max_live_stream_retries_title">Maximale Anzahl von Wiederholungsversuchen für Live-Streams</string>
+  <string name="pref_max_live_stream_retries_summary">Nach dieser Anzahl an Netzwerkfehlern zum nächsten Video in der Warteschlange springen oder 0 eingeben, um es unbegrenzt oft erneut zu versuchen..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Wiederholungsintervall für den Live-Stream (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Zeit zwischen den einzelnen Wiederholungsversuchen..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Multiplikationsfaktor zur Durchführung einer relativen Anpassung..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tunnelbau</string>

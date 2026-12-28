@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">när mindre än 100%, volymökning..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Stegvis ökning av ljudvolymen (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">när man är på 100%, förstärkningssteg..</string>
+  <string name="pref_max_live_stream_retries_title">Maximalt antal försök vid livestreaming</string>
+  <string name="pref_max_live_stream_retries_summary">hoppa till nästa video i kön efter det här antalet nätverksfel, eller 0 för att fortsätta försöka på obestämd tid..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervall för nytt försök vid livestreaming (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">tiden mellan varje nytt försök..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">multiplikationsfaktor för att genomföra en relativ justering..</string>
   <string name="pref_enable_tunneled_video_playback_title">Spårgrävning</string>

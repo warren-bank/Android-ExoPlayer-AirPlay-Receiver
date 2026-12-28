@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">ha e le ka tlase ho 100%, Keketseho ea moqolo..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Keketso ea molumo (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">ha e le 100%, Keketseho ea khatiso..</string>
+  <string name="pref_max_live_stream_retries_title">Max Tekeletso tsa Phatlalatso e Phelang</string>
+  <string name="pref_max_live_stream_retries_summary">Tlola ho ea videong e latelang moleng kamora liphoso tse ngata tsa marang-rang, kapa 0 ho leka hape ka ho sa feleng..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Kaho ea nako ea teko ea ho boela ho phallela ka kotloloho (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Nako lipakeng tsa teko e \'ngoe le e \'ngoe ea ho leka hape..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">lehlakore x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Tekanyo ea ho atisa bakeng sa tokiso e amanang..</string>
   <string name="pref_enable_tunneled_video_playback_title">Ho cheka tselana ka tlas\'a naha</string>

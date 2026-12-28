@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">cando menos que 100%, incremento de volume..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Incremento do volume de audio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">cando en 100%, incremento de amplificación..</string>
+  <string name="pref_max_live_stream_retries_title">Max retransmisión en directo de repeticións</string>
+  <string name="pref_max_live_stream_retries_summary">saltar ao seguinte vídeo da fila despois de tantos erros de rede, ou 0 para volver a tentar indefinidamente..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervalo de reintento de transmisión en directo (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">tempo entre cada intento de reintento..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">factor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">factor de multiplicación para aplicar un axuste relativo..</string>
   <string name="pref_enable_tunneled_video_playback_title">Túnel de carreira</string>

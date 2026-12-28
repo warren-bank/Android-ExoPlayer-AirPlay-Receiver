@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">fa e le kwa tlase ga 100%, Koketsego ya bolumo..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Oketsa modumo wa modumo (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">fa kwa 100%, Koketso ya kgodiso..</string>
+  <string name="pref_max_live_stream_retries_title">Max Live Stream Ditekeletso gape</string>
+  <string name="pref_max_live_stream_retries_summary">Tlola go ya kwa bidiong e e latelang mo moleng morago ga diphoso tsa neteweke di le kana, kgotsa 0 go leka gape go ya go ileng..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Kgaolo ya go leka gape ya phasalatso e e tshelang (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Nako fa gare ga tekeletso nngwe le nngwe ya go leka gape..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">lebaka x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Selekanyo sa go atisa go dira paakanyo e e amanang..</string>
   <string name="pref_enable_tunneled_video_playback_title">Go epa mosima wa seporo</string>

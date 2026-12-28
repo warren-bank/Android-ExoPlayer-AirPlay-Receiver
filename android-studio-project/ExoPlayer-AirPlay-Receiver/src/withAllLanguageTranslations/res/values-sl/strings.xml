@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">kadar je manj kot 100%, povečanje prostornine..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Povečanje glasnosti zvoka (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">ko je v 100%, povečanje ojačitve..</string>
+  <string name="pref_max_live_stream_retries_title">Največje število ponovnih poskusov pri neposrednem prenosu</string>
+  <string name="pref_max_live_stream_retries_summary">preskoči na naslednji videoposnetek v čakalni vrsti po tem številu omrežnih napak ali vpiši 0, da se poskus ponavlja v nedogled..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Interval ponovnega poskusa pri neposrednem prenosu (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">čas med posameznimi poskusi ponovnega poskusa..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">multiplikacijski faktor za izvedbo relativne prilagoditve..</string>
   <string name="pref_enable_tunneled_video_playback_title">Izgradnja železniških predorov</string>

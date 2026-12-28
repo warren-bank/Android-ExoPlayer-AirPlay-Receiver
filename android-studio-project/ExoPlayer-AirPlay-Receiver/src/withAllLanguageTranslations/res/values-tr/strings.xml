@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">...\'dan az olduğunda 100%, hacim artışı..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Ses Seviyesi Artırma Adımı (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">şu anda 100%, amplifikasyon artışı..</string>
+  <string name="pref_max_live_stream_retries_title">Maksimum Canlı Yayın Yeniden Deneme Sayısı</string>
+  <string name="pref_max_live_stream_retries_summary">Bu kadar ağ hatasından sonra kuyruktaki bir sonraki videoya geç veya 0 girerek süresiz olarak yeniden dene..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Canlı Yayın Yeniden Deneme Aralığı (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">her yeniden deneme girişimi arasındaki süre..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktör x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">göreceli bir düzeltme uygulamak için çarpım faktörü..</string>
   <string name="pref_enable_tunneled_video_playback_title">Ray Tünel Açma</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">以下の場合 100%, 体積の増加量..</string>
   <string name="pref_audio_volume_boost_db_increment_title">音量アップの増分 (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">～のときに 100%, 増幅増分..</string>
+  <string name="pref_max_live_stream_retries_title">Max ライブストリームの再試行回数</string>
+  <string name="pref_max_live_stream_retries_summary">この回数のネットワークエラーが発生したら、キュー内の次の動画にスキップするか、0に設定して無期限に再試行する..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">ライブ配信の再試行間隔 (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">各再試行の間の時間..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">因子 x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">相対的な調整を行うための乗数..</string>
   <string name="pref_enable_tunneled_video_playback_title">トラックのトンネル化</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">wanneer minder as 100%, volumetoename..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Oudioomvangverhoging met een stap (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">wanneer by 100%, versterkingsincrement..</string>
+  <string name="pref_max_live_stream_retries_title">Max regstreekse stroomherhalings</string>
+  <string name="pref_max_live_stream_retries_summary">Slaan oor na die volgende video in die ry na soveel netwerkfoute, of 0 om onbepaald weer te probeer..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Regstreekse stroom-herproewinterval (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">tyd tussen elke poging tot herhaling..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">vermenigvuldigingsfaktor om \'n relatiewe aanpassing toe te pas..</string>
   <string name="pref_enable_tunneled_video_playback_title">Spoorspoeling</string>

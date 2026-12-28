@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">pa eo nebeutoc\'h eget 100%, Kresk ar volumm..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Kresk unanenn e lakaad ar son (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">pa emaon e 100%, Kresk ampledadur..</string>
+  <string name="pref_max_live_stream_retries_title">Adkrogadurioù Max war-eeun</string>
+  <string name="pref_max_live_stream_retries_summary">Lammat d\'ar video da heul er renk goude kement-se a fazioù rouedad, pe 0 evit adkregiñ dizehan..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Etreamzer adkregiñ ar skignadur eeun (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Amzer etre pep esaeadenn adarre..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Faktor lieskementiñ da lakaat un azasadenn gevatal..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tunelerezh hent-houarn</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">apabila kurang daripada 100%, penambahan isipadu..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Penambahan kelantangan audio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">apabila di 100%, penambahan penguatan..</string>
+  <string name="pref_max_live_stream_retries_title">Max Ulang Siaran Langsung</string>
+  <string name="pref_max_live_stream_retries_summary">Langkau ke video seterusnya dalam barisan selepas ini banyak ralat rangkaian, atau 0 untuk mencuba semula tanpa had..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Selang Cubaan Semula Siaran Langsung (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">masa antara setiap cubaan semula..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">faktor pengganda untuk menerapkan pelarasan relatif..</string>
   <string name="pref_enable_tunneled_video_playback_title">Penjejakan Terowong</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">аҙ булғанда 100%, күләм артышы..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Аудио тауыш күләмен арттырыу (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">ваҡытта 100%, көсәйтеү артышы..</string>
+  <string name="pref_max_live_stream_retries_title">Макс лайв-стрим ҡабатлауҙары</string>
+  <string name="pref_max_live_stream_retries_summary">Был тиклем селтәр хаталарынан һуң чираттағы видеоға күсергә, йәки 0-ға баҫып сикһеҙ ҡабаттан һынап ҡарарға..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Туры эфирҙы ҡабаттан һынау арауығы (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Һәр ҡабаттан тырышыу тырышлығы араһындағы ваҡыт..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">фактор x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Нисбәтле төҙәтмә индереү өсөн тапҡырлау коэффициенты..</string>
   <string name="pref_enable_tunneled_video_playback_title">Трассаны туннелләү</string>

@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">~보다 작을 때 100%, 부피 증가량..</string>
   <string name="pref_audio_volume_boost_db_increment_title">오디오 볼륨 증폭 단계 (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">~일 때 100%, 증폭 증가량..</string>
+  <string name="pref_max_live_stream_retries_title">Max 라이브 스트림 재시도 횟수</string>
+  <string name="pref_max_live_stream_retries_summary">이만큼의 네트워크 오류가 발생하면 대기열의 다음 동영상으로 건너뛰거나, 0을 입력하면 무제한으로 재시도합니다...</string>
+  <string name="pref_live_stream_retry_ms_interval_title">라이브 스트림 재시도 간격 (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">각 재시도 사이의 시간 간격..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">요인 x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">상대적 조정을 적용하기 위한 곱셈 계수..</string>
   <string name="pref_enable_tunneled_video_playback_title">궤도 터널링</string>

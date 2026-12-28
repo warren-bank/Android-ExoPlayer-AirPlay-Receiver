@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">az olduqda 100%, həcm artımı..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Audio səs səviyyəsini artır (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">olduqda 100%, gücləndirmə artımı..</string>
+  <string name="pref_max_live_stream_retries_title">Maximum Canlı Yayın Təkrarları</string>
+  <string name="pref_max_live_stream_retries_summary">Bu qədər şəbəkə xətasından sonra növbədəki növbəti videoya keç, və ya 0 daxil etməklə sonsuzluğa qədər yenidən cəhd et..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Canlı yayım yenidən cəhd intervalı (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Hər təkrar cəhd arasındakı vaxt..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">nisbi tənzimləmə tətbiq etmək üçün vurma əmsalı..</string>
   <string name="pref_enable_tunneled_video_playback_title">Marşrut tunelləşdirilməsi</string>

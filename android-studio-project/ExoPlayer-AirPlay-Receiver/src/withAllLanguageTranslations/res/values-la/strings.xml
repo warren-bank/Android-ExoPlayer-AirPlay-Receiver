@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">cum minus quam 100%, Volumen incrementum..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Volumen Sonitus Incrementum (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">cum ad 100%, Incrementum Amplificationis..</string>
+  <string name="pref_max_live_stream_retries_title">Maximus Fluminis Vivi Reditus</string>
+  <string name="pref_max_live_stream_retries_summary">Salite ad proximum videonem in ordine post tot errores retiales, aut ad zero ut infinite iterum conetis...</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervallum Conatus Redintegrati Transmissiónis Continuae (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Tempus inter unum et alterum conatum..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">factor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">coefficientia ad accommodationem relativam adhibendam..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tunnellatio Cursus</string>

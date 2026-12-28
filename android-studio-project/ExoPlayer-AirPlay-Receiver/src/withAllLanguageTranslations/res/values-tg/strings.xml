@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">вақте ки камтар аз 100%, афзоиши ҳаҷм..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Афзоиши ҳаҷми садо (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">вақте ки дар 100%, афзоиши тақвият..</string>
+  <string name="pref_max_live_stream_retries_title">Макс такрорҳои пахши зинда</string>
+  <string name="pref_max_live_stream_retries_summary">Пас аз ин теъдод хатоҳои шабакавӣ ба видеои навбатӣ дар навбат гузаред, ё 0 барои бепоён дубора кӯшиш кардан..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Фосилаи кӯшиши дубораи пахши зинда (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">вақт байни ҳар як кӯшиши такрорӣ..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">омил x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">коэффисиенти афзоиш барои татбиқи танзими нисбӣ..</string>
   <string name="pref_enable_tunneled_video_playback_title">Туннелкунии роҳ</string>

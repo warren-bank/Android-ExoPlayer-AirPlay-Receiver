@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">аз болгондо 100%, көлөмдүн өсүшү..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Аудио үнүн жогорулатуу кадам (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">качан болгондо 100%, Күчөтүү өсүшү..</string>
+  <string name="pref_max_live_stream_retries_title">Макс түз эфирде кайра аракеттер</string>
+  <string name="pref_max_live_stream_retries_summary">Тармактык каталардын ушунча санынан кийин кезектеги кийинки видеону өтүү же 0га коюп чексиз кайра аракет кылуу..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Түз агымды кайра аракеттенүү аралыгы (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Ар бир кайра аракеттенүүгө болгон убакыт аралыгы..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">фактор x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Салыштырмалуу түзөтүү киргизүү үчүн көбөйтүү коэффициенти..</string>
   <string name="pref_enable_tunneled_video_playback_title">Трекке тоннел куруу</string>

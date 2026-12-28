@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">nuair is lú ná 100%, Méadú toirte..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Méadú ar an méid fuaime (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">nuair ag 100%, Méadú ar an aimplithe..</string>
+  <string name="pref_max_live_stream_retries_title">Athchraoltaí Uasta Sruth Beo</string>
+  <string name="pref_max_live_stream_retries_summary">Léim go dtí an chéad fhíseán eile sa scuaine tar éis an oiread seo earráidí líonra, nó 0 chun iarracht a dhéanamh arís go deo..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">eatramh ath-iarrachta sruthú beo (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">an t-am idir gach iarracht ath-iarrachta..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">fachtóir x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">fachtóir iolraithe chun coigeartú coibhneasta a chur i bhfeidhm..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tolladh Rian</string>

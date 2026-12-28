@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">meta inqas minn 100%, żieda fil-volum..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Żieda fil-volum tal-awdjo (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">meta f\' 100%, żieda fl-amplifikazzjoni..</string>
+  <string name="pref_max_live_stream_retries_title">Max Riċeppjonijiet tal-Stream Live</string>
+  <string name="pref_max_live_stream_retries_summary">għaddi għall-vidjo li jmiss fil-kju wara dan in-numru ta\' żbalji tan-netwerk, jew 0 biex terġa\' tipprova indefinitament..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervall ta\' tentattiv mill-ġdid għall-xandir dirett (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Ħin bejn kull tentattiv ta\' ritentattiva..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">fattur x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">fattur ta\' moltiplikazzjoni biex japplika aġġustament relattiv..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tunnellar tat-traċċa</string>

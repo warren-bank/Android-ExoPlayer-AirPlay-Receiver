@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">کله چې له ... څخه کم وي 100%, د حجم زیاتوالی..</string>
   <string name="pref_audio_volume_boost_db_increment_title">د غږ لوړولو زیاتوالی (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">کله چې په 100%, د تقویې زیاتوالی..</string>
+  <string name="pref_max_live_stream_retries_title">د مکس ژوندۍ خپرونې بیا هڅې</string>
+  <string name="pref_max_live_stream_retries_summary">د دومره شبکويي تېروتنو وروسته په کتار کې بلې ویډیو ته تېر شئ، یا ۰ ته د تل لپاره بیا هڅه وکړئ..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">د ژوندۍ خپرونې د بیا هڅې وقفه (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">د هرې بیا هڅې ترمنځ وخت..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">عامل x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">د نسبي تعدیل پلي کولو لپاره ضرب کوونکی فکتور..</string>
   <string name="pref_enable_tunneled_video_playback_title">د ټریک تونل کول</string>

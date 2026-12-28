@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">როდესაც ნაკლებია 100%, მოცულობის მატება..</string>
   <string name="pref_audio_volume_boost_db_increment_title">აუდიო ხმის გაძლიერება (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">როდესაც 100%, გაძლიერების მატება..</string>
+  <string name="pref_max_live_stream_retries_title">მაქსის პირდაპირი ეთერის გამეორებები</string>
+  <string name="pref_max_live_stream_retries_summary">გადასვლა რიგში მდგომ შემდეგ ვიდეოზე ამდენი ქსელური შეცდომის შემდეგ, ან 0-ზე განუსაზღვრელი დროით ხელახლა მოსაცდელად..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">პირდაპირი ტრანსლაციის ხელახალი მცდელობის ინტერვალი (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">თითოეულ ხელახალ მცდელობას შორის დრო..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">ფაქტორი x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">რელატიური კორექტირების მისანიჭებელი გამრავლების კოეფიციენტი..</string>
   <string name="pref_enable_tunneled_video_playback_title">სარკინიგზო გვირაბგამყვანი სამუშაოები</string>

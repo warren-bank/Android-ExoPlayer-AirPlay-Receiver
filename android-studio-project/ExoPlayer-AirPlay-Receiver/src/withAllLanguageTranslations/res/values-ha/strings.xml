@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">idan ƙasa da 100%, ƙarin yawa..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Ƙara ƙarar sauti (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">lokacin a 100%, ƙarin ƙara..</string>
+  <string name="pref_max_live_stream_retries_title">Max sake-watsa kai tsaye</string>
+  <string name="pref_max_live_stream_retries_summary">tsallaka zuwa bidiyo na gaba a jerin bayan wannan adadin kurakuran cibiyar sadarwa, ko 0 don sake gwadawa har abada..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Tsawon lokacin jiran sake gwada watsa kai tsaye (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Lokaci tsakanin kowace yunƙurin sake gwadawa..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">abun tasiri x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">ƙimar ninka don aiwatar da gyara na dangantaka..</string>
   <string name="pref_enable_tunneled_video_playback_title">Hangar Hanyar</string>

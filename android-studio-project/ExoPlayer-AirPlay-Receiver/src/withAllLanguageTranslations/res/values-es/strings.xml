@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">cuando es menor que 100%, incremento de volumen..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Incremento del volumen de audio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">cuando en 100%, incremento de amplificación..</string>
+  <string name="pref_max_live_stream_retries_title">Número máximo de reintentos de transmisión en directo</string>
+  <string name="pref_max_live_stream_retries_summary">pasar al siguiente vídeo de la cola tras este número de errores de red, o 0 para volver a intentarlo indefinidamente..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Intervalo entre reintentos de la retransmisión en directo (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">tiempo transcurrido entre cada intento de reintento..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">factor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">factor de multiplicación para aplicar un ajuste relativo..</string>
   <string name="pref_enable_tunneled_video_playback_title">Túneles ferroviarios</string>

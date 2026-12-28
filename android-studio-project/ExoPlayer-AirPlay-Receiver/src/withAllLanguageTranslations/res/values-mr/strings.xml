@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">जेव्हा पेक्षा कमी 100%, परिमाण वाढ..</string>
   <string name="pref_audio_volume_boost_db_increment_title">ऑडिओ आवाज वाढवा (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">जेव्हा ते 100%, वर्धन वाढ..</string>
+  <string name="pref_max_live_stream_retries_title">मॅक्स लाईव्ह स्ट्रीम पुनःप्रयत्न</string>
+  <string name="pref_max_live_stream_retries_summary">इतक्या नेटवर्क त्रुटींनंतर रांगेतल्या पुढील व्हिडिओवर जा, किंवा अनंतपर्यंत पुन्हा प्रयत्न करण्यासाठी 0..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">लाइव्ह स्ट्रीम पुन्हा प्रयत्न अंतराल (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">प्रत्येक पुनःप्रयत्नाच्या दरम्यानचा वेळ..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">घटक x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">सापेक्ष समायोजन करण्यासाठी गुणाकार घटक..</string>
   <string name="pref_enable_tunneled_video_playback_title">ट्रॅक टनेलिंग</string>

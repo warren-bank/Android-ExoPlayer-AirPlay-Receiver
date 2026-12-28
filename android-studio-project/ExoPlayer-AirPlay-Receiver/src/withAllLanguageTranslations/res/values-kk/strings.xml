@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">кем болғанда 100%, көлемнің артуы..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Дыбыс деңгейін арттыру қадамы (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">кезде 100%, Күшейту өсімі..</string>
+  <string name="pref_max_live_stream_retries_title">Макс тікелей эфирді қайталаулар</string>
+  <string name="pref_max_live_stream_retries_summary">Осыған дейінгі желілік қателер санынан кейін кезектегі келесі видеоға секіру немесе 0-ге тең болса, шексіз қайта сынау..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Тікелей эфирді қайталау аралығы (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Әрбір қайталау әрекеті арасындағы уақыт..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">фактор x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Салыстырмалы түзетуді қолдану үшін көбейту коэффициенті..</string>
   <string name="pref_enable_tunneled_video_playback_title">Жол қазу</string>

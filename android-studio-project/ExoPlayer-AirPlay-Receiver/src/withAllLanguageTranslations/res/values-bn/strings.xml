@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">যখন কম 100%, পরিমাণ বৃদ্ধি..</string>
   <string name="pref_audio_volume_boost_db_increment_title">অডিও ভলিউম বৃদ্ধি করুন (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">যখন এট 100%, বর্ধন বৃদ্ধি..</string>
+  <string name="pref_max_live_stream_retries_title">সর্বোচ্চ লাইভ স্ট্রিম পুনঃপ্রচার</string>
+  <string name="pref_max_live_stream_retries_summary">এতগুলো নেটওয়ার্ক ত্রুটির পর সারিতে থাকা পরবর্তী ভিডিওতে যেতে, অথবা ০ দিলে অনির্দিষ্টকাল পুনরায় চেষ্টা করতে..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">লাইভ স্ট্রিম পুনঃচেষ্টা ব্যবধান (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">প্রতিটি পুনঃচেষ্টার প্রচেষ্টার মধ্যে সময়..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">অঙ্গ, উপাদান, কারণ, ফ্যাক্টর x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">আপেক্ষিক সমন্বয় প্রয়োগ করার গুণনকারী..</string>
   <string name="pref_enable_tunneled_video_playback_title">ট্র্যাক সুড়ঙ্গকরণ</string>

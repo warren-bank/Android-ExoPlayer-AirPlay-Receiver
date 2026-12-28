@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">бага байх үед 100%, Эзлэхүүн нэмэгдэл..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Дууны хэмжээг нэмэгдүүлэх (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">хаана байхдаа 100%, өсөлтийн нэмэгдэл..</string>
+  <string name="pref_max_live_stream_retries_title">Макс шууд дамжуулалтын дахин оролдлогууд</string>
+  <string name="pref_max_live_stream_retries_summary">Сүлжээний энэ олон алдаанаас хойш дараалалд байгаа дараагийн видео руу үсрэх эсвэл 0-г сонгож хязгааргүй удаа дахин оролдох..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Шууд дамжуулалтыг дахин оролдох завсарын хугацаа (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Нэг бүрэн оролдлого хоорондын хугацаа..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">фактор x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Харилцан харьцааны тохируулга хийх үржүүлэгч..</string>
   <string name="pref_enable_tunneled_video_playback_title">Замын хонгил гаргах</string>

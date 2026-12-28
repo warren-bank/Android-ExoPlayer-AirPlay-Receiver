@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">sa\'ive jave 100%, Hetave..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Pu ñembotuichave (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">ojeimévo 100%, Ñembohetave..</string>
+  <string name="pref_max_live_stream_retries_title">Max Mbohasajey Mbohasapyre</string>
+  <string name="pref_max_live_stream_retries_summary">Ohasa video oúvape filápe ko\'ã jey oĩ rire apañuái red-pe, térã 0 oñeha\'ã jey hag̃ua opa\'ỹre..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Mboy aravópa oha\'ã jeyta ñembohasa en vivo (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Ára oñembojo\'a\'ỹva peteĩ ñeha\'ã ha ambue apytépe..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Mba\'e omoambuéva x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Mbohetaha ojepurúva oñemyatyrõ hag̃ua joja rupive..</string>
   <string name="pref_enable_tunneled_video_playback_title">Tape Yvyguy Ñembohasa</string>

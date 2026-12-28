@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">калі менш за 100%, прырост аб\'ёму..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Павелічэнне гучнасці гуку (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">калі на 100%, прырост узмацнення..</string>
+  <string name="pref_max_live_stream_retries_title">Макс паўторныя трансляцыі ўжывую</string>
+  <string name="pref_max_live_stream_retries_summary">Перайсці да наступнага відэа ў чарзе пасля такой колькасці сеткавых памылак, або 0 для неабмежаванай паўторнай спробы..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Інтэрвал паўторнай спробы трансляцыі ў прамым эфіры (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">час паміж кожнай спробай паўтору..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">фактар x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">множнік для прымянення адноснага карэктавання..</string>
   <string name="pref_enable_tunneled_video_playback_title">Трасаванне тунэлявання</string>

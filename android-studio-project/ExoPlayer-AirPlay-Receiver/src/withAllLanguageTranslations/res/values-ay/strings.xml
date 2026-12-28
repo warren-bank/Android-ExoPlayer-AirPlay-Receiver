@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">pisi ukhaxa 100%, Jilxataña..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Ist\'añan ch\'amapa jilxattayaña (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">kunapachatix 100%, Jilxattäwi yapxata..</string>
+  <string name="pref_max_live_stream_retries_title">Max Jach\'a Jakäwi Uñt\'ayäwinak Wasitat Uñt\'ayaña</string>
+  <string name="pref_max_live_stream_retries_summary">Aka qawqha llika pantjasiwinaka qhipata, suyäwin utjki uka qhipa video ukaru saraqaña, jan ukax 0 ukaru wiñayatak wasitat yant\'añataki..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Jikthaptañatak Juk\'a Pacha (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">Sapa mayni wasitat yant\'añanaka taypi pacha..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">Luriri x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">Maynit maynikam askichañatak mirantayiri..</string>
   <string name="pref_enable_tunneled_video_playback_title">Thakhi manqha t\'uqtaña</string>

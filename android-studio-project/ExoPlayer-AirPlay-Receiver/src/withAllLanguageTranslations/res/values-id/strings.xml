@@ -44,6 +44,10 @@
   <string name="pref_audio_volume_percent_increment_summary">ketika kurang dari 100%, penambahan volume..</string>
   <string name="pref_audio_volume_boost_db_increment_title">Peningkatan Volume Audio (dB)</string>
   <string name="pref_audio_volume_boost_db_increment_summary">ketika berada di 100%, peningkatan amplifikasi..</string>
+  <string name="pref_max_live_stream_retries_title">Jumlah Maksimum Percobaan Ulang Streaming Langsung</string>
+  <string name="pref_max_live_stream_retries_summary">lewati ke video berikutnya dalam antrian setelah terjadi sejumlah kesalahan jaringan ini, atau 0 untuk mencoba lagi tanpa batas..</string>
+  <string name="pref_live_stream_retry_ms_interval_title">Interval Ulang Siaran Langsung (ms)</string>
+  <string name="pref_live_stream_retry_ms_interval_summary">selang waktu antara setiap upaya percobaan ulang..</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_title">faktor x TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES</string>
   <string name="pref_ts_extractor_timestamp_search_bytes_factor_summary">faktor perkalian untuk menerapkan penyesuaian relatif..</string>
   <string name="pref_enable_tunneled_video_playback_title">Pengerjaan Terowongan Rel</string>
