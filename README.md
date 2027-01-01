@@ -1128,8 +1128,11 @@ note: not case sensitive, unless `SHIFT` is explicitly specified.
   - is the final release that supports API 21 (Android 5.0, Lollipop)
     * includes AndroidX Media3 [1.5.0](https://github.com/androidx/media/blob/1.5.0/constants.gradle#L17)
 * [v3.15.4](https://github.com/warren-bank/Android-ExoPlayer-AirPlay-Receiver/releases/tag/v3.15.4)
-  - is the most recent release that supports API 23 (Android 6.0, Marshmallow)
+  - is the final release that supports API 23 (Android 6.0, Marshmallow)
     * includes AndroidX Media3 [1.11.0](https://github.com/androidx/media/blob/1.11.0/gradle/libs.versions.toml#L7)
+* [v3.16.0](https://github.com/warren-bank/Android-ExoPlayer-AirPlay-Receiver/releases/tag/v3.16.0)
+  - is the most recent release that supports API 24 (Android 7.0, Nougat)
+    * includes AndroidX Media3 [1.12.0-rc02](https://github.com/androidx/media/blob/1.12.0-rc02/gradle/libs.versions.toml#L6)
 
 - - - -
 

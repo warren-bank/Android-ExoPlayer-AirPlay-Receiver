@@ -873,67 +873,66 @@ public class PreferencesMgr {
   }
 
   private static boolean update_preference(Context context, SharedPreferences.Editor editor, int pref_key_id, String raw_value) {
-    switch(pref_key_id) {
-      case R.string.prefkey_mdsn_server_name :
-        return setPrefString(context, editor, pref_key_id, /* old_value= */ mdsn_server_name, raw_value);
+    if (pref_key_id == R.string.prefkey_mdsn_server_name)
+      return setPrefString(context, editor, pref_key_id, /* old_value= */ mdsn_server_name, raw_value);
 
-      case R.string.prefkey_http_api_password :
-        return setPrefString(context, editor, pref_key_id, /* old_value= */ http_api_password, raw_value);
+    if (pref_key_id == R.string.prefkey_http_api_password)
+      return setPrefString(context, editor, pref_key_id, /* old_value= */ http_api_password, raw_value);
 
-      case R.string.prefkey_default_user_agent :
-        return setPrefString(context, editor, pref_key_id, /* old_value= */ default_user_agent, raw_value);
+    if (pref_key_id == R.string.prefkey_default_user_agent)
+      return setPrefString(context, editor, pref_key_id, /* old_value= */ default_user_agent, raw_value);
 
-      case R.string.prefkey_max_audio_volume_boost_db :
-        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ max_audio_volume_boost_db, raw_value);
+    if (pref_key_id == R.string.prefkey_max_audio_volume_boost_db)
+      return setPrefInteger(context, editor, pref_key_id, /* old_value= */ max_audio_volume_boost_db, raw_value);
 
-      case R.string.prefkey_max_parallel_downloads :
-        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ max_parallel_downloads, raw_value);
+    if (pref_key_id == R.string.prefkey_max_parallel_downloads)
+      return setPrefInteger(context, editor, pref_key_id, /* old_value= */ max_parallel_downloads, raw_value);
 
-      case R.string.prefkey_seek_back_ms_increment :
-        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ seek_back_ms_increment, raw_value);
+    if (pref_key_id == R.string.prefkey_seek_back_ms_increment)
+      return setPrefInteger(context, editor, pref_key_id, /* old_value= */ seek_back_ms_increment, raw_value);
 
-      case R.string.prefkey_seek_forward_ms_increment :
-        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ seek_forward_ms_increment, raw_value);
+    if (pref_key_id == R.string.prefkey_seek_forward_ms_increment)
+      return setPrefInteger(context, editor, pref_key_id, /* old_value= */ seek_forward_ms_increment, raw_value);
 
-      case R.string.prefkey_audio_volume_percent_increment :
-        return setPrefFloat(context, editor, pref_key_id, /* old_value= */ audio_volume_percent_increment, raw_value);
+    if (pref_key_id == R.string.prefkey_audio_volume_percent_increment)
+      return setPrefFloat(context, editor, pref_key_id, /* old_value= */ audio_volume_percent_increment, raw_value);
 
-      case R.string.prefkey_audio_volume_boost_db_increment :
-        return setPrefFloat(context, editor, pref_key_id, /* old_value= */ audio_volume_boost_db_increment, raw_value);
+    if (pref_key_id == R.string.prefkey_audio_volume_boost_db_increment)
+      return setPrefFloat(context, editor, pref_key_id, /* old_value= */ audio_volume_boost_db_increment, raw_value);
 
-      case R.string.prefkey_max_live_stream_retries :
-        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ max_live_stream_retries, raw_value);
+    if (pref_key_id == R.string.prefkey_max_live_stream_retries)
+      return setPrefInteger(context, editor, pref_key_id, /* old_value= */ max_live_stream_retries, raw_value);
 
-      case R.string.prefkey_live_stream_retry_ms_interval :
-        return setPrefInteger(context, editor, pref_key_id, /* old_value= */ live_stream_retry_ms_interval, raw_value);
+    if (pref_key_id == R.string.prefkey_live_stream_retry_ms_interval)
+      return setPrefInteger(context, editor, pref_key_id, /* old_value= */ live_stream_retry_ms_interval, raw_value);
 
-      case R.string.prefkey_ts_extractor_timestamp_search_bytes_factor :
-        return setPrefFloat(context, editor, pref_key_id, /* old_value= */ ts_extractor_timestamp_search_bytes_factor, raw_value);
+    if (pref_key_id == R.string.prefkey_ts_extractor_timestamp_search_bytes_factor)
+      return setPrefFloat(context, editor, pref_key_id, /* old_value= */ ts_extractor_timestamp_search_bytes_factor, raw_value);
 
-      case R.string.prefkey_enable_tunneled_video_playback :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_tunneled_video_playback, raw_value);
+    if (pref_key_id == R.string.prefkey_enable_tunneled_video_playback)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_tunneled_video_playback, raw_value);
 
-      case R.string.prefkey_enable_hdmv_dts_audio_streams :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_hdmv_dts_audio_streams, raw_value);
+    if (pref_key_id == R.string.prefkey_enable_hdmv_dts_audio_streams)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_hdmv_dts_audio_streams, raw_value);
 
-      case R.string.prefkey_pause_on_change_to_audio_output_device :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ pause_on_change_to_audio_output_device, raw_value);
+    if (pref_key_id == R.string.prefkey_pause_on_change_to_audio_output_device)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ pause_on_change_to_audio_output_device, raw_value);
 
-      case R.string.prefkey_prefer_extension_renderer :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ prefer_extension_renderer, raw_value);
+    if (pref_key_id == R.string.prefkey_prefer_extension_renderer)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ prefer_extension_renderer, raw_value);
 
-      case R.string.prefkey_enable_audio_passthrough :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_audio_passthrough, raw_value);
+    if (pref_key_id == R.string.prefkey_enable_audio_passthrough)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_audio_passthrough, raw_value);
 
-      case R.string.prefkey_enable_downmix_surround_sound_to_stereo :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_downmix_surround_sound_to_stereo, raw_value);
+    if (pref_key_id == R.string.prefkey_enable_downmix_surround_sound_to_stereo)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_downmix_surround_sound_to_stereo, raw_value);
 
-      case R.string.prefkey_enable_downmix_stereo_sound_to_mono :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_downmix_stereo_sound_to_mono, raw_value);
+    if (pref_key_id == R.string.prefkey_enable_downmix_stereo_sound_to_mono)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_downmix_stereo_sound_to_mono, raw_value);
 
-      case R.string.prefkey_enable_keycode_event_notifications :
-        return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_keycode_event_notifications, raw_value);
-    }
+    if (pref_key_id == R.string.prefkey_enable_keycode_event_notifications)
+      return setPrefBoolean(context, editor, pref_key_id, /* old_value= */ enable_keycode_event_notifications, raw_value);
+
     return false;
   }
 
@@ -945,107 +944,65 @@ public class PreferencesMgr {
   }
 
   private static void update_internal_state(Context context, SharedPreferences prefs, int pref_key_id) {
-    switch(pref_key_id) {
-      case R.string.prefkey_mdsn_server_name : {
-        mdsn_server_name = get_mdsn_server_name(context, prefs);
-        break;
-      }
+    if (pref_key_id == R.string.prefkey_mdsn_server_name)
+      mdsn_server_name = get_mdsn_server_name(context, prefs);
 
-      case R.string.prefkey_http_api_password : {
-        http_api_password = get_http_api_password(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_http_api_password)
+      http_api_password = get_http_api_password(context, prefs);
 
-      case R.string.prefkey_default_user_agent : {
-        default_user_agent = get_default_user_agent(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_default_user_agent)
+      default_user_agent = get_default_user_agent(context, prefs);
 
-      case R.string.prefkey_max_audio_volume_boost_db : {
-        max_audio_volume_boost_db = get_max_audio_volume_boost_db(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_max_audio_volume_boost_db)
+      max_audio_volume_boost_db = get_max_audio_volume_boost_db(context, prefs);
 
-      case R.string.prefkey_max_parallel_downloads : {
-        max_parallel_downloads = get_max_parallel_downloads(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_max_parallel_downloads)
+      max_parallel_downloads = get_max_parallel_downloads(context, prefs);
 
-      case R.string.prefkey_seek_back_ms_increment : {
-        seek_back_ms_increment = get_seek_back_ms_increment(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_seek_back_ms_increment)
+      seek_back_ms_increment = get_seek_back_ms_increment(context, prefs);
 
-      case R.string.prefkey_seek_forward_ms_increment : {
-        seek_forward_ms_increment = get_seek_forward_ms_increment(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_seek_forward_ms_increment)
+      seek_forward_ms_increment = get_seek_forward_ms_increment(context, prefs);
 
-      case R.string.prefkey_audio_volume_percent_increment : {
-        audio_volume_percent_increment = get_audio_volume_percent_increment(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_audio_volume_percent_increment)
+      audio_volume_percent_increment = get_audio_volume_percent_increment(context, prefs);
 
-      case R.string.prefkey_audio_volume_boost_db_increment : {
-        audio_volume_boost_db_increment = get_audio_volume_boost_db_increment(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_audio_volume_boost_db_increment)
+      audio_volume_boost_db_increment = get_audio_volume_boost_db_increment(context, prefs);
 
-      case R.string.prefkey_max_live_stream_retries : {
-        max_live_stream_retries = get_max_live_stream_retries(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_max_live_stream_retries)
+      max_live_stream_retries = get_max_live_stream_retries(context, prefs);
 
-      case R.string.prefkey_live_stream_retry_ms_interval : {
-        live_stream_retry_ms_interval = get_live_stream_retry_ms_interval(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_live_stream_retry_ms_interval)
+      live_stream_retry_ms_interval = get_live_stream_retry_ms_interval(context, prefs);
 
-      case R.string.prefkey_ts_extractor_timestamp_search_bytes_factor : {
-        ts_extractor_timestamp_search_bytes_factor = get_ts_extractor_timestamp_search_bytes_factor(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_ts_extractor_timestamp_search_bytes_factor)
+      ts_extractor_timestamp_search_bytes_factor = get_ts_extractor_timestamp_search_bytes_factor(context, prefs);
 
-      case R.string.prefkey_enable_tunneled_video_playback : {
-        enable_tunneled_video_playback = get_enable_tunneled_video_playback(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_enable_tunneled_video_playback)
+      enable_tunneled_video_playback = get_enable_tunneled_video_playback(context, prefs);
 
-      case R.string.prefkey_enable_hdmv_dts_audio_streams : {
-        enable_hdmv_dts_audio_streams = get_enable_hdmv_dts_audio_streams(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_enable_hdmv_dts_audio_streams)
+      enable_hdmv_dts_audio_streams = get_enable_hdmv_dts_audio_streams(context, prefs);
 
-      case R.string.prefkey_pause_on_change_to_audio_output_device : {
-        pause_on_change_to_audio_output_device = get_pause_on_change_to_audio_output_device(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_pause_on_change_to_audio_output_device)
+      pause_on_change_to_audio_output_device = get_pause_on_change_to_audio_output_device(context, prefs);
 
-      case R.string.prefkey_prefer_extension_renderer : {
-        prefer_extension_renderer = get_prefer_extension_renderer(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_prefer_extension_renderer)
+      prefer_extension_renderer = get_prefer_extension_renderer(context, prefs);
 
-      case R.string.prefkey_enable_audio_passthrough : {
-        enable_audio_passthrough = get_enable_audio_passthrough(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_enable_audio_passthrough)
+      enable_audio_passthrough = get_enable_audio_passthrough(context, prefs);
 
-      case R.string.prefkey_enable_downmix_surround_sound_to_stereo : {
-        enable_downmix_surround_sound_to_stereo = get_enable_downmix_surround_sound_to_stereo(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_enable_downmix_surround_sound_to_stereo)
+      enable_downmix_surround_sound_to_stereo = get_enable_downmix_surround_sound_to_stereo(context, prefs);
 
-      case R.string.prefkey_enable_downmix_stereo_sound_to_mono : {
-        enable_downmix_stereo_sound_to_mono = get_enable_downmix_stereo_sound_to_mono(context, prefs);
-        break;
-      }
+    else if (pref_key_id == R.string.prefkey_enable_downmix_stereo_sound_to_mono)
+      enable_downmix_stereo_sound_to_mono = get_enable_downmix_stereo_sound_to_mono(context, prefs);
 
-      case R.string.prefkey_enable_keycode_event_notifications : {
-        enable_keycode_event_notifications = get_enable_keycode_event_notifications(context, prefs);
-        break;
-      }
-    }
+    else if (pref_key_id == R.string.prefkey_enable_keycode_event_notifications)
+      enable_keycode_event_notifications = get_enable_keycode_event_notifications(context, prefs);
   }
 
   // ---------------------------------------------------------------------------

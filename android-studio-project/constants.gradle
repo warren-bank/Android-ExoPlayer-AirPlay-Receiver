@@ -1,21 +1,21 @@
 project.ext {
     applicationId      = 'com.github.warren_bank.exoplayer_airplay_receiver'
 
-    releaseVersionCode = Integer.parseInt("003150423", 10)  //Integer.MAX_VALUE == 2147483647
-    releaseVersion     = '003.15.04-23API'
-    javaVersion        = JavaVersion.VERSION_17             //https://docs.gradle.org/8.9/javadoc/org/gradle/api/JavaVersion.html
-    minSdkVersion      = 23
+    releaseVersionCode = Integer.parseInt("003160024", 10)  //Integer.MAX_VALUE == 2147483647
+    releaseVersion     = '003.16.00-24API'
+    javaVersion        = JavaVersion.VERSION_17             //https://docs.gradle.org/9.5.1/javadoc/org/gradle/api/JavaVersion.html
+    minSdkVersion      = 24
 
-    targetSdkVersion   = 36
-    compileSdkVersion  = 36
-    buildToolsVersion  = '36.1.0'
+    targetSdkVersion   = 37
+    compileSdkVersion  = 37
+    buildToolsVersion  = '37.0.0'
 
     libVersionDdPlist        = '1.23'
     libVersionJmDNS          = '3.5.8'
-    libVersionAndroidxMedia3 = '1.11.0'
+    libVersionAndroidxMedia3 = '1.12.0-rc02'
 
     // keep versions of AndroidX libraries in sync with those used by AndroidX Media3:
-    //   https://github.com/androidx/media/blob/1.11.0/gradle/libs.versions.toml#L21
+    //   https://github.com/androidx/media/blob/1.12.0-rc02/gradle/libs.versions.toml#L24
 
     libVersionAndroidxAnnotation = '1.6.0'
     libVersionAndroidxAppCompat  = '1.6.1'

@@ -1,0 +1,52 @@
+name: 'Android - Build APKs'
+
+on:
+  workflow_dispatch: # Allows manual triggers
+
+env:
+  project_dir: android-studio-project/
+  app_dir: ExoPlayer-AirPlay-Receiver
+  GRADLE_USER_HOME: "${RUNNER_TOOL_CACHE}/gradle"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+
+      - name: Deserialize keystore
+        run: |
+          echo -n "${{ secrets.KEYSTORE_BASE64 }}" | base64 --decode > "${GITHUB_WORKSPACE}/keystore.jks"
+
+      - name: Test keystore
+        run: |
+          keytool -list -keystore "${GITHUB_WORKSPACE}/keystore.jks" -storepass "${{ secrets.KEYSTORE_PASSWORD }}" -alias "key"
+
+      - name: Build release
+        run: |
+          cd ${{ env.project_dir }}.
+          chmod +x ./gradlew
+          # print all variants
+          ./gradlew tasks --all
+          # build all release variants
+          ./gradlew assembleRelease                                                      \
+            "-Pandroid.injected.signing.store.file=${GITHUB_WORKSPACE}/keystore.jks"     \
+            "-Pandroid.injected.signing.store.password=${{ secrets.KEYSTORE_PASSWORD }}" \
+            "-Pandroid.injected.signing.key.alias=key"                                   \
+            "-Pandroid.injected.signing.key.password=${{ secrets.KEYSTORE_PASSWORD }}"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release
+          path: |
+            ${{ env.project_dir }}${{ env.app_dir }}/build/outputs/apk/*/release/*.apk
+          retention-days: 1
+          compression-level: 0
+          archive: true

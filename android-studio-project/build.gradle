@@ -1,10 +1,10 @@
 buildscript {
     repositories {
         google()
-        jcenter()
+        mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.7.2'                         // https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
+        classpath 'com.android.tools.build:gradle:9.5.3'                         // https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
                                                                                  // https://developer.android.com/build/releases/gradle-plugin#updating-gradle
                                                                                  // https://developer.android.com/build/releases/gradle-plugin#api-level-support
 
@@ -15,7 +15,7 @@ buildscript {
 allprojects {
     repositories {
         google()
-        jcenter()
+        mavenCentral()
     }
 }
 

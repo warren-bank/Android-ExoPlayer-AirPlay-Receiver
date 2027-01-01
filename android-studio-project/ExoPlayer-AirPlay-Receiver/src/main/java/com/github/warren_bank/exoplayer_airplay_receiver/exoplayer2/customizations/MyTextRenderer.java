@@ -78,8 +78,7 @@ public class MyTextRenderer extends NonFinalTextRenderer implements TextSynchron
 
   @Override
   public void render(long positionUs, long elapsedRealtimeUs) {
-    positionUs        += offsetPositionUs;
-    elapsedRealtimeUs += offsetPositionUs;
+    positionUs += offsetPositionUs;
 
     super.render(positionUs, elapsedRealtimeUs);
   }
