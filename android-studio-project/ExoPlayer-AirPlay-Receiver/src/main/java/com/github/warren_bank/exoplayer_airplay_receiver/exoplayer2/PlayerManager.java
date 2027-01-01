@@ -40,6 +40,7 @@ import androidx.media3.exoplayer.source.MergingMediaSource;
 import androidx.media3.exoplayer.source.ProgressiveMediaSource;
 import androidx.media3.exoplayer.source.ShuffleOrder.DefaultShuffleOrder;
 import androidx.media3.exoplayer.source.SingleSampleMediaSource;
+import androidx.media3.exoplayer.source.TimeOffsetMediaSource;
 import androidx.media3.exoplayer.dash.DashMediaSource;
 import androidx.media3.exoplayer.hls.HlsMediaSource;
 import androidx.media3.exoplayer.rtsp.RtspMediaSource;
@@ -1200,8 +1201,10 @@ public final class PlayerManager implements Player.Listener, PreferencesMgr.OnPr
   public void AirPlay_set_captions_offset(long offset) {
     TextSynchronizer textSynchronizer = getTextSynchronizer();
 
-    if (textSynchronizer != null)
+    if (textSynchronizer != null) {
       textSynchronizer.setTextOffset(offset);
+      updateTimeOffsetMediaSource(textSynchronizer.getTimeOffset());
+    }
   }
 
   /**
@@ -1214,8 +1217,33 @@ public final class PlayerManager implements Player.Listener, PreferencesMgr.OnPr
 
     TextSynchronizer textSynchronizer = getTextSynchronizer();
 
-    if (textSynchronizer != null)
+    if (textSynchronizer != null) {
       textSynchronizer.addTextOffset(offset);
+      updateTimeOffsetMediaSource(textSynchronizer.getTimeOffset());
+    }
+  }
+
+  private void updateTimeOffsetMediaSource(long timeOffsetUs) {
+    if (concatenatingMediaSource == null)
+      return;
+
+    for (int i=0; i < concatenatingMediaSource.getSize(); i++) {
+      MediaSource mediaSource = concatenatingMediaSource.getMediaSource(i);
+
+      if (mediaSource instanceof TimeOffsetMediaSource) {
+        TimeOffsetMediaSource timeOffsetMediaSource = (TimeOffsetMediaSource) mediaSource;
+        timeOffsetMediaSource.setTimeOffsetUs(timeOffsetUs);
+      }
+    }
+  }
+
+  private void updateTimeOffsetMediaSource(TimeOffsetMediaSource timeOffsetMediaSource) {
+    TextSynchronizer textSynchronizer = getTextSynchronizer();
+
+    if (textSynchronizer != null) {
+      long timeOffsetUs = textSynchronizer.getTimeOffset();
+      timeOffsetMediaSource.setTimeOffsetUs(timeOffsetUs);
+    }
   }
 
   /**
@@ -1989,7 +2017,10 @@ public final class PlayerManager implements Player.Listener, PreferencesMgr.OnPr
 
     MediaSource clippedMediaSource = applyClippingProperties(mergedMediaSource, sample);
 
-    return clippedMediaSource;
+    TimeOffsetMediaSource timeOffsetMediaSource = new TimeOffsetMediaSource(clippedMediaSource, 0L);
+    updateTimeOffsetMediaSource(timeOffsetMediaSource);
+
+    return timeOffsetMediaSource;
   }
 
   private MediaSource buildUriMediaSource(VideoSource sample) {

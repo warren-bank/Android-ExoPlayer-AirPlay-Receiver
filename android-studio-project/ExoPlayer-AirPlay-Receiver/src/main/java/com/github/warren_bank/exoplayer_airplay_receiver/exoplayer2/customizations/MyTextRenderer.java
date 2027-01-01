@@ -76,12 +76,14 @@ public class MyTextRenderer extends NonFinalTextRenderer implements TextSynchron
   // override: NonFinalTextRenderer
   // ---------------------------------------------------------------------------
 
+/*
   @Override
   public void render(long positionUs, long elapsedRealtimeUs) {
     positionUs += offsetPositionUs;
 
     super.render(positionUs, elapsedRealtimeUs);
   }
+*/
 
   @Override
   protected void invokeUpdateOutputInternal(CueGroup oldCueGroup) {
